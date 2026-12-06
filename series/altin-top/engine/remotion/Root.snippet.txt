@@ -1,0 +1,9 @@
+42:import { AltinTopShort, altintopFrames } from "./videos/altintop/AltinTop";
+43:import { EpShort, epFrames } from "./videos/altintop/EpShort";
+44:import { SEG_NAMES } from "./videos/altintop/eps";
+202:    <Composition id="AltinTop-B01-tr" component={AltinTopShort} defaultProps={{ lang: "tr" as const, subs: true }} durationInFrames={altintopFrames("tr")} fps={30} width={1080} height={1920} />
+203:    <Composition id="AltinTop-B01-en" component={AltinTopShort} defaultProps={{ lang: "en" as const, subs: true }} durationInFrames={altintopFrames("en")} fps={30} width={1080} height={1920} />
+204:    <Composition id="AltinTop-B01-Game-tr" component={AltinTopShort} defaultProps={{ lang: "tr" as const, subs: true, clean: true }} durationInFrames={altintopFrames("tr") - END_CARD} fps={30} width={1080} height={1920} />
+205:    <Composition id="AltinTop-B01-Game-en" component={AltinTopShort} defaultProps={{ lang: "en" as const, subs: true, clean: true }} durationInFrames={altintopFrames("en") - END_CARD} fps={30} width={1080} height={1920} />
+206:    {SEG_NAMES.flatMap((g) => (["tr", "en"] as const).map((l) => (
+207:      <Composition key={`${g}-${l}`} id={`AT-${g.replace(/_/g, "-")}-${l}`} component={EpShort} defaultProps={{ seg: g, lang: l }} durationInFrames={epFrames(g, l)} fps={30} width={1080} height={1920} />

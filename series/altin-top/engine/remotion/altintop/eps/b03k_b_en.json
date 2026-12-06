@@ -1,0 +1,1 @@
+{"seg": "b03k_b", "lang": "en", "frames": 112, "shots": [{"a": 8, "b": 104, "set": "dorm", "cam": {"t": "single", "who": ["A15"], "side": 1, "d": 1.8, "push": 0.1}, "cast": [{"k": "A15", "at": [-2.6, -2.4], "pose": {"expr": "stern", "mode": "sit"}, "y": 0.6}]}], "talk": {}, "lines": [], "ui": null, "cards": null, "title": null, "endText": null}

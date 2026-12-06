@@ -1,0 +1,1 @@
+{"seg": "b04k_b", "lang": "tr", "frames": 112, "shots": [{"a": 8, "b": 104, "set": "parkg", "cam": {"t": "wide", "who": [], "pos": [-4, 2.2, 9], "look": [0.5, 0.8, 2]}, "cast": [{"k": "M15", "at": [0.5, 2.0], "pose": {"expr": "neutral", "wave": 0.9}}]}], "talk": {}, "lines": [], "ui": null, "cards": null, "title": null, "endText": null}

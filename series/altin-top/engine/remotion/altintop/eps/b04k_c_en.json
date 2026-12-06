@@ -1,0 +1,1 @@
+{"seg": "b04k_c", "lang": "en", "frames": 106, "shots": [{"a": 8, "b": 98, "set": "car", "cam": {"t": "single", "who": ["A15"], "side": 1, "d": 1.2, "push": 0.1}, "cast": [{"k": "A15", "at": [0.4, -0.4], "pose": {"expr": "stern", "mode": "sit", "facing": -1}, "y": 0.1}]}], "talk": {}, "lines": [], "ui": null, "cards": null, "title": null, "endText": null}

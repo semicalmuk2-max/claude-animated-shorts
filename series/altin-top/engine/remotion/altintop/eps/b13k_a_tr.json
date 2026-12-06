@@ -1,0 +1,1 @@
+{"seg": "b13k_a", "lang": "tr", "frames": 106, "shots": [{"a": 8, "b": 98, "set": "dorm", "cam": {"t": "single", "who": ["AS"], "side": 1, "d": 1.4}, "cast": [{"k": "AS", "at": [-2.6, -2.4], "pose": {"expr": "smile", "mode": "sit"}, "y": 0.6}]}], "talk": {}, "lines": [], "ui": null, "cards": null, "title": null, "endText": null}

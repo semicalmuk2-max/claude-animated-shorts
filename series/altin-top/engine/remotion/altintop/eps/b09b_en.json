@@ -1,0 +1,1 @@
+{"seg": "b09b", "lang": "en", "frames": 106, "shots": [{"a": 8, "b": 98, "set": "office", "cam": {"t": "move", "who": [], "pos": [0.4, 1.4, -0.4], "look": [-0.05, 0.8, -1.3], "pos2": [0.25, 1.15, -0.8]}, "cast": [{"k": "AS", "at": [0.8, 0.6], "pose": {"expr": "neutral"}}], "dof": 12}], "talk": {}, "lines": [], "ui": null, "cards": null, "title": null, "endText": null}
