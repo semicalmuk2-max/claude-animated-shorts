@@ -16,7 +16,7 @@ ROWS = {r[0]: r for r in L}
 clean = lambda s: re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", "", s)).strip()
 SUBL = ["tr", "en"]
 EXTRA = {}   # extra subtitle languages: lines_<lg>.json {id: text} next to this file
-for lg in ("de", "es", "fr", "pt"):
+for lg in ("de", "es", "fr", "pt", "zh", "hi", "ar", "bn"):
     p = os.path.join(HERE, f"lines_{lg}.json")
     if os.path.exists(p): EXTRA[lg] = json.load(io.open(p, encoding="utf-8")); SUBL.append(lg)
 
@@ -26,7 +26,13 @@ def text_of(id_, lg):
     if lg == "tr": return clean(ROWS[id_][2])
     if lg == "en": return clean(ROWS[id_][3])
     return EXTRA[lg][id_]
-def sentences(t): return [s.strip() for s in re.findall(r"[^.!?…]+[.!?…]*['\"’]?", t) if s.strip()]
+# sentence ends: Latin . ! ? …, Arabic ؟, Devanagari danda ।, CJK 。！？ (closing quotes stay with the sentence)
+def sentences(t): return [s.strip() for s in re.findall(r"[^.!?…؟।。！？]+[.!?…؟।。！？]*['\"’」»]?", t) if s.strip()]
+CJK = re.compile(r"[　-〿一-鿿＀-￯]")
+# Chinese names and club/award names: one unit when wrapping (longest first)
+ZH_TERMS = sorted(["安东·克里斯顿", "迈克尔·雷耶斯", "卡洛斯·雷耶斯", "埃米尔·斯特恩", "雷克斯·杜瓦尔", "玛拉·林德",
+                   "阿特拉斯体育俱乐部", "阿特拉斯", "因佩里亚", "瓦洛里亚", "金宝球奖", "金宝球", "大陆皇冠杯",
+                   "迈克尔", "安东", "斯特恩", "特奥", "莱昂", "布鲁诺", "鲁伊", "黑尔", "卡洛斯", "奥斯卡", "……", "——"], key=len, reverse=True)
 def last_sentence(id_, lg): return sentences(text_of(id_, lg))[-1]
 
 
@@ -35,7 +41,18 @@ def chunks(text, width=38):
     """split a text into cue texts of at most 2 lines x ~38 chars, breaking at sentence then word boundaries"""
     out = []
     for s in sentences(text) or [text]:
-        lines = textwrap.wrap(s, width=width, break_long_words=False)
+        if CJK.search(s):   # no spaces in Chinese: wrap by characters (~16 a line); names never split, prefer breaks after punctuation
+            atoms = re.findall("|".join(map(re.escape, ZH_TERMS)) + r"|.", s)
+            lines, cur = [], ""
+            for a in atoms:
+                if cur and len(cur) + len(a) > 16 and a not in "，。！？、；：」…—":
+                    cut = max(cur.rfind(p) for p in "，、；：")   # break after the last comma if it leaves a decent line
+                    if cut >= 7: lines.append(cur[:cut + 1]); cur = cur[cut + 1:]
+                    else: lines.append(cur); cur = ""
+                cur += a
+            if cur: lines.append(cur)
+        else:
+            lines = textwrap.wrap(s, width=width, break_long_words=False)
         for i in range(0, len(lines), 2): out.append("\n".join(lines[i:i + 2]))
     return out
 
