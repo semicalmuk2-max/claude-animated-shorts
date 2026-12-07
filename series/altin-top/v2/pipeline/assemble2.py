@@ -94,7 +94,7 @@ def build_video(segs, lang, out_noaudio, hold):
     with open(lst, "w") as fh:
         for s in segs: fh.write(f"file '{SEG}/{s}_{lang}.mp4'\n")
     vf = ["-vf", f"tpad=stop_mode=clone:stop_duration={hold}"] if hold else []
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, *vf, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, *vf, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
          "-pix_fmt", "yuv420p", "-r", "30", "-movflags", "+faststart", out_noaudio])
     os.remove(lst)
 
@@ -114,6 +114,13 @@ def fname(id_, lang): return f"at2_{id_.lower()}_{lang}"
 
 def make(id_, segs, lang, q=False, mem=False, end=False):
     import mix2
+    lock = f"{OUT}/{fname(id_, lang)}.lock"
+    if os.path.exists(lock): print("busy", id_, lang); return None
+    open(lock, "w").close()
+    try: return _make(id_, segs, lang, q, mem, end, mix2)
+    finally: os.remove(lock)
+
+def _make(id_, segs, lang, q, mem, end, mix2):
     parts, off = [], 0.0
     for s in segs:
         c = cue(s, lang); parts.append((off, c)); off += c["frames"] / FPS
@@ -176,7 +183,7 @@ if __name__ == "__main__":
             for l in langs:
                 if not segs_ready(n["segs"], l): print("skip (segments missing)", n["id"], l); continue
                 if "--skip-done" in sys.argv and os.path.exists(f"{OUT}/{fname(n['id'], l)}.qc.json"): continue
-                make(n["id"], n["segs"], l, q=bool(n["q"]), end=n["kind"] == "end")
+                make(n["id"], n["segs"], l, q=bool(n.get("q")), end=n["kind"] == "end")
         for c in CLIPS:
             if want and c not in want and c.upper() not in want: continue
             for l in langs:

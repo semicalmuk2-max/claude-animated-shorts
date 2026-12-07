@@ -117,7 +117,7 @@ def define(seg, B, C, cam, I):
           ball={"from": [-0.7, 0.11, -6.75], "to": [1.1, 1.15, -10.3], "a": 0.5, "b": 1.2, "arc": 0.5}, sfx=[("kick", 0.5), ("net", 1.2), ("cheer", 1.3, 3.5)]),
         B("park", cam("group", "A10", "KID3", "TEO", d=3.6, side=1), [C("A10", -0.4, -7.6, e="laugh", wave=0.9), C("KID3", 0.8, -8.4, e="laugh", wave=0.8), C("KEEP", -1.6, -8.6, e="pained"), C("TEO", -0.2, -6.6, e="shock")], [], mn=2.8, mood="triumph", flash=0.5),
         B("park", cam("single", "M10", side=-1, d=1.9), [C("M10", 2.4, -6.4, e="pained", m="kneel" if False else None, face=-1)], [], mn=2.4, mood="sorrow"),
-        B("park", cam("wide", pos=[3, 2.2, -1], look=[3.0, 1.0, -5]), [C("LEON", 9.2, 3.9, to=[0.6, -4.4], e="smile"), C("BRUNO", 9.2, 5.0, to=[-1.9, -4.6], e="neutral"), C("A10", -0.6, -6.2, e="laugh"), C("M10", 1.3, -6.0, e="pained", face=-1)], [], mn=3.0, mood="warm"),
+        B("park", cam("wide", pos=[-2.0, 1.7, -10.5], look=[4.0, 1.0, -1.5]), [C("LEON", 9.2, 3.9, to=[0.6, -4.4], e="smile"), C("BRUNO", 9.2, 5.0, to=[-1.9, -4.6], e="neutral"), C("A10", -0.6, -6.2, e="laugh"), C("M10", 1.3, -6.0, e="pained", face=-1)], [], mn=3.0, mood="warm"),
         B("park", cam("two", "LEON", "A10", side=-1, d=2.8), PK2("shock", "pained"), ["b02s_l1"], names=["LEON", "BRUNO"], mood="warm"),
         B("park", cam("single", "M10", side=-1, d=1.7), PK2("nervous", "stern"), ["b02s_m1"], mood="tension"),
         B("park", cam("ots", "M10", "BRUNO", side=1), PK2("nervous", "pained", be="neutral"), ["b02s_b1"], mood="tension"),
@@ -129,7 +129,7 @@ def define(seg, B, C, cam, I):
         B("park", cam("wide", pos=[-4, 3.4, -1], look=[1, 0.8, -9]), [C("A10", -0.7, -6.4, e="smile"), C("M10", 2.4, -6.6, e="stern", face=-1), C("KEEP", -0.3, -9.2, to=[-1.0, -9.3], e="shock")], [], mn=3.0, mood="triumph",
           ball={"from": [-0.7, 0.11, -6.75], "to": [2.2, 0.11, -6.9], "a": 0.3, "b": 0.8}, sfx=[("kick", 0.3), ("kick", 1.2), ("net", 1.8), ("cheer", 1.9, 3.5)]),
         B("park", cam("two", "M10", "A10", side=-1, d=2.2), [C("M10", 0.4, -7.6, e="laugh", wave=0.9), C("A10", -0.5, -7.4, e="laugh", wave=0.9)], ["b02p_m0"], mood="triumph", flash=0.5),
-        B("park", cam("wide", pos=[3, 2.2, -1], look=[3.0, 1.0, -5]), [C("LEON", 9.2, 3.9, to=[0.6, -4.4], e="smile"), C("BRUNO", 9.2, 5.0, to=[-1.9, -4.6], e="smile"), C("A10", -0.6, -6.2, e="laugh"), C("M10", 1.3, -6.0, e="laugh", face=-1)], [], mn=3.0, mood="warm"),
+        B("park", cam("wide", pos=[-2.0, 1.7, -10.5], look=[4.0, 1.0, -1.5]), [C("LEON", 9.2, 3.9, to=[0.6, -4.4], e="smile"), C("BRUNO", 9.2, 5.0, to=[-1.9, -4.6], e="smile"), C("A10", -0.6, -6.2, e="laugh"), C("M10", 1.3, -6.0, e="laugh", face=-1)], [], mn=3.0, mood="warm"),
         B("park", cam("two", "LEON", "M10", side=1, d=2.8), PK2("smile", "shock"), ["b02p_l1"], names=["LEON", "BRUNO"], mood="warm"),
         B("park", cam("single", "M10", side=-1, d=1.7), PK2("shock", "smile"), ["b02p_m1"], mood="warm"),
         B("park", cam("two", "BRUNO", "A10", side=-1, d=2.6), PK2("laugh", "smile", be="smile"), ["b02p_b1"], mood="warm"),
@@ -676,8 +676,8 @@ def define(seg, B, C, cam, I):
         B("alley", cam("single", "M30", side=-1, d=1.7), [C("M30", 2.0, -0.4, e="stern", face=-1, knife=1)], [], mn=2.4, rain=1, mood="tension", sfx=[("knife", 0.3)]),
         B("alley", cam("wide", pos=[3.4, 1.4, 1.4], look=[2.0, 1.0, -0.4]), [C("M30", 2.0, -0.4, e="stern", face=-1, knife=1)], [], mn=1.4, rain=1, mood="tension"),
         B("alley", cam("single", "ACOAT", side=1, d=1.6), [C("ACOAT", 0.6, 2.0, to=[0.4, 2.8], e="shock", orb=0.5, face=1)], [], mn=1.4, rain=1, mood="tension"),
-        B("black", cam("wide"), [], [], mn=9.0, mood=None, sfx=[("stabseq", 0.2)]),
-        B("black", cam("wide"), [], ["s4_n"], mn=4.0, mood="sorrow", lead=0.6, hold=1.4),
+        B("black", cam("wide"), [], [], mn=6.8, mood=None, sfx=[("stabseq", 0.2)]),
+        B("black", cam("wide"), [], ["s4_n"], mn=3.0, mood="sorrow", lead=0.6, hold=1.0),
         B("black", cam("wide"), [], [], mn=3.6, mood="sorrow"),
     ])
     seg("s5", end=5, beats=[
@@ -723,3 +723,71 @@ def define(seg, B, C, cam, I):
         B("alley", cam("two", "MKIT", "ACOAT", side=-1, d=2.0), [C("ACOAT", 0.0, 0.6, e="laugh", orb=0.5, face=1), C("MKIT", 0.8, 0.8, umbrella=1, face=-1)], ["s8_m"], rain=1, mood="warm"),
         B("alley", cam("wide", pos=[0.4, 2.2, -6], look=[0.4, 1.2, 4]), [C("ACOAT", 0.0, 0.6, to=[0.0, 9.0], e="laugh", orb=0.5), C("MKIT", 0.7, 0.8, to=[0.7, 9.2], umbrella=1, e="laugh")], [], mn=5.6, rain=1, mood="warm"),
     ], fade_out=20)
+
+    # ================================================================== v2.1 staging: entrances, ambience, reactions (no new dialogue)
+    X = seg.ext
+    # B02-Ş: the kids carry the scorer, the scouts write a name; before the question, the scouts wait and Michael looks down
+    X("b02s", 3, [B("park", cam("wide", pos=[-5, 2.4, -3], look=[0, 1.0, -8]), [C("A10", -0.4, -7.6, e="laugh", wave=1), C("KID3", 0.6, -8.0, e="laugh", wave=1), C("TEO", -1.4, -8.2, e="pained"), C("KEEP", 1.6, -9.0, e="pained")], [], mn=3.2, mood="triumph", sfx=[("cheer", 0.0, 3.0)]),
+                  B("park", cam("two", "LEON", "BRUNO", side=-1, d=2.6), [C("LEON", 9.2, 3.9, m="sit", e="smile", face=-1, phone=0.4), C("BRUNO", 9.2, 5.0, m="sit", e="neutral", face=-1)], [], mn=3.0, mood="warm", sfx=[("pen", 0.6)])])
+    X("b02s", 8, [B("park", cam("two", "LEON", "BRUNO", side=-1, d=3.0), PK2("nervous", "pained", le="neutral"), [], mn=2.6, mood="tension"),
+                  B("park", cam("single", "M10", side=-1, d=1.7), PK2("nervous", "pained"), [], mn=2.4, mood="sorrow")])
+    # B02-P: the scouts note both names; the walk home at sunset
+    X("b02p", 3, [B("park", cam("two", "LEON", "BRUNO", side=-1, d=2.6), [C("LEON", 9.2, 3.9, m="sit", e="smile", face=-1), C("BRUNO", 9.2, 5.0, m="sit", e="smile", face=-1)], [], mn=3.0, mood="warm", sfx=[("pen", 0.6)])])
+    X("b02p", 7, [B("street", cam("wide", pos=[6.5, 1.9, 2.5], look=[0, 1.1, -0.5]), [C("A10", 5.0, 3.5, to=[-0.4, -0.6], e="laugh"), C("M10", 5.8, 3.8, to=[0.4, -0.6], e="laugh", wave=0.5)], [], mn=4.2, card="steps", light="golden", mood="nostalgia", sfx=[("steps", 0.2, 3.6)])])
+    # B03: Anton & Michael arrive at the academy gate for the first time
+    X("b03", 1, [B("academy", cam("wide", pos=[-3, 1.8, 40], look=[0, 1.4, 30]), [C("A15", -0.8, 38, to=[-0.6, 31], e="nervous"), C("M15", 0.6, 38.4, to=[0.4, 31.2], e="smile")], [], mn=3.6, rain=1, mood="nostalgia", sfx=[("steps", 0.2, 3.2)])])
+    # B04: training before the tournament: Michael lands badly and hides it
+    X("b04", 1, [B("academy", cam("track", "M15", side=1, d=3.0), [C("M15", 1.2, 8, to=[0.8, -4], run=True, e="stern"), C("A15", -1.6, 6, to=[-1.2, -2], run=True, e="stern"), C("KIDT", 0.4, -6, to=[0.8, -3.6], run=True)], [], mn=3.4, card="next", mood="tension", sfx=[("kick", 0.6), ("kick", 1.8), ("thud", 3.0)]),
+                 B("academy", cam("single", "M15", side=-1, d=1.8), [C("M15", 0.8, -4, m="sit", e="pained", tears=0.3)], [], mn=2.6, mood="tension", sfx=[("groan", 0.2)]),
+                 B("academy", cam("track", "M15", side=1, d=3.2), [C("M15", 0.8, -4, to=[2.6, 2.0], e="stern"), C("STERN", -14, -12, e="stern")], [], mn=3.4, mood="tension")])
+    # B05: Anton walks down the corridor and knocks; the contract on the desk
+    X("b05", 0, [B("corridor", cam("wide", pos=[0.4, 1.7, 7], look=[0, 1.3, -4]), [C("A15", 0.4, 5.5, to=[0.2, -2.0], e="nervous"), C("M15", 1.2, -1.5, m="sit", y=0.0, e="nervous")], [], mn=4.0, mood="tension", sfx=[("steps", 0.2, 3.2), ("door", 3.6)])])
+    X("b05", 3, [B("office", cam("wide", pos=[0.3, 1.6, -0.6], look=[-0.2, 0.85, -1.4]), OFFC(), [], mn=2.6, mood="tension", sfx=[("paper", 0.4)])])
+    # B07: Anton steps onto the rooftop, Duval stands to greet him
+    X("b07", 0, [B("restaurant", cam("wide"), [C("DUVAL", -0.8, -1.6, e="smile", face=1, wave=0.6), C("AS", 3.0, 2.0, to=[0.8, -1.0], e="neutral")], [], mn=4.0, mood="tension", sfx=[("steps", 0.2, 3.0), ("glass", 2.4)])])
+    # B09: Michael comes on as a substitute after his injury
+    X("b09", 1, [B("stadium", cam("wide", pos=[16, 2.0, -6], look=[12, 1.2, -8]), [C("M24", 13.2, -8, to=[9.0, -8.4], run=True, e="stern"), C("ATL2", 9.0, -8.6, to=[13.2, -8.0], e="neutral")], [], mn=3.6, mood="tension", sfx=[("applause", 0.0, 3.0, -24)]),
+                 B("stadium", cam("single", "A24", side=1, d=1.8), [C("A24", 0, -10, e="smile", wave=0.6)], [], mn=2.0, mood="warm")])
+    # B10: final day: the stadium fills, players change, Duval walks in
+    X("b10", 0, [B("gate", cam("wide"), [C("FAN", -2.2, 1.0, to=[-1.0, -1.6]), C("FAN2", 2.0, 2.0, to=[0.9, -1.6]), C("FAN", 3.2, 3.0, to=[1.8, -0.8]), C("FAN2", -3.0, 3.6, to=[-1.4, -0.4])], [], mn=3.6, mood="tension", sfx=[("crowdout", 0.0, 3.6)]),
+                 B("locker", cam("wide", pos=[3.6, 1.8, 3.4], look=[-1.5, 1.0, -2.8]), [C("M24", -0.8, -2.6, m="sit", e="neutral"), C("ATL", -2.4, -3.0, m="sit"), C("ATL2", 1.8, -3.0, m="sit"), C("A24", 2.6, -0.8, e="neutral", face=-1)], [], mn=3.4, mood="tension")])
+    X("b10", 2, [B("locker", cam("single", "M24", side=-1, d=1.8), [C("M24", -0.8, -2.6, m="sit", e="pained", face=1)], [], mn=2.6, mood="tension")])
+    # B11: the teams walk out, the clock, the last minutes
+    X("b11", 1, [B("stadium", cam("wide", pos=[0, 3, 14], look=[0, 1.4, 0]), [C("A24", -0.8, 6, to=[-0.8, -2], e="stern"), C("M24", 0.8, 6.4, to=[0.8, -1.6], e="stern"), C("ATL", -2.2, 7.0, to=[-2.2, -1.0]), C("ATL2", 2.2, 7.2, to=[2.2, -0.8])], [], mn=4.0, mood="tension", sfx=[("roar", 0.0, 4.0)]),
+                 B("stadium", cam("two", "A24", "M24", side=1, d=2.2), [C("A24", -0.4, -2, e="nervous", face=1), C("M24", 0.4, -1.6, e="nervous", face=-1)], [], mn=2.6, mood="tension")])
+    # B12: the gala fills; Michael comes in and takes his seat
+    X("b12", 1, [B("gala", cam("wide", pos=[-4, 3.2, -2], look=[0, 1.2, -8]), [C("MG", -3.0, 0.0, to=[0.0, -6.0], e="smile"), C("AG", -1.6, -8.6, m="sit", e="smile")], [], mn=4.2, crowd="up", mood="nostalgia", sfx=[("steps", 0.2, 3.6)]),
+                 B("gala", cam("two", "AG", "MG", side=1, d=3.2), [C("AG", -1.6, -8.6, m="sit", e="smile", wave=0.6), MG3("smile", 0.6)], [], mn=2.6, crowd="up", mood="warm")])
+    # B11K: the walk-out, Anton in Imperia colours facing Atlas
+    X("b11k", 1, [B("stadium", cam("two", "AI", "M24", side=1, d=2.6), [C("AI", -0.6, -2, e="stern", face=1), C("M24", 0.6, -2.2, e="stern", face=-1)], [], mn=3.4, mood="tension", sfx=[("whistle", 2.6, 1)])])
+    # A1: the park in the evening, Michael alone
+    X("a1", 2, [B("parks", cam("wide", pos=[-6, 4, 10], look=[0, 0.8, -8]), [C("M10", 0.6, -8.4, e="neutral", phone=0.5)], [], mn=3.4, light="streetnight", mood="sorrow")])
+    # A3: the crowd outside the stadium; Michael checks his pockets; Anton laces up in the tunnel
+    X("a3", 1, [B("gate", cam("single", "MW", side=-1, d=1.8), [C("MW", 0.4, -0.4, e="nervous")], [], mn=2.6, mood="tension"),
+                B("gate", cam("wide", pos=[1.0, 2.2, 6], look=[0, 2.0, -3]), [C("FAN", -2.2, 3.0, to=[-1.0, -1.6]), C("FAN2", 2.0, 3.0, to=[0.9, -1.6]), C("MW", 0.4, -0.4, e="pained"), C("GUV", 0.0, -1.4)], [], mn=3.0, mood="tension", sfx=[("crowdout", 0.0, 3.0)])])
+    X("a3", 3, [B("corridor", cam("single", "A19", side=1, d=1.7), [C("A19", 0.4, -2.0, e="stern", face=1)], [], mn=2.6, mood="tension", sfx=[("chant", 0.0, 2.6, -30)])])
+    # endings: let them land
+    X("s1", "end", [B("park", cam("wide", pos=[-6, 22, 22], look=[-3, 0, -2], pos2=[-4, 12, 14], look2=[0, 0, -3]), [C("KID1", 1.0, -4, to=[0.2, -7], run=True, e="laugh"), C("KID2", -1.6, -3, to=[-0.6, -6], run=True, e="laugh"), C("AS", 9.2, 3.9, m="sit", e="smile", face=-1), C("MC", 9.2, 5.0, m="sit", e="smile", face=-1)], [], mn=5.0, mood="nostalgia")])
+    X("s2", "end", [B("hotelroom", cam("wide"), [C("AS", 1.4, -2.0, m="sit", y=0.5, e="neutral")], [], mn=4.0, card="s7b", mood="sorrow"),
+                    B("hotelroom", cam("single", "AS", side=1, d=1.8), [C("AS", 1.4, -2.0, m="sit", y=0.5, e="pained")], [], mn=3.2, mood="sorrow"),
+                    B("parks", cam("wide", pos=[-6, 4, 10], look=[0, 0.8, -8]), [C("MC", 0.6, -8.4, e="pained")], [], mn=4.6, light="streetnight", mood="sorrow", ball={"from": [0.35, 0.11, -8.2], "to": [0.6, 0.11, -11], "a": 0.8, "b": 2.2}, sfx=[("kick", 0.8)])])
+    X("s2b", "end", [B("hotelroom", cam("wide"), [C("AS", 1.4, -2.0, m="sit", y=0.5, e="neutral")], [], mn=4.0, card="s7b", mood="sorrow"),
+                     B("parks", cam("wide", pos=[-6, 4, 10], look=[0, 0.8, -8]), [C("MC", 0.6, -8.4, e="pained", medal=1)], [], mn=4.6, light="streetnight", mood="sorrow")])
+    X("s3", "end", [B("park", cam("wide", pos=[-6, 6, 12], look=[0, 0.6, -6]), [C("AS", -0.6, -5, to=[0.2, -7.6], run=True, e="laugh"), C("MC", 1.6, -6, to=[1.2, -8.6], run=True, e="laugh")], [], mn=5.0, card="s1", mood="nostalgia",
+                       ball={"from": [-0.4, 0.11, -5.4], "to": [1.2, 0.11, -8.4], "a": 0.4, "b": 2.8}, sfx=[("kick", 0.4), ("kick", 1.4), ("kick", 2.6)]),
+                    B("park", cam("two", "MC", "AS", side=-1, d=2.0), [C("MC", 1.0, -8.6, e="laugh", face=-1), C("AS", 0.0, -8.4, e="laugh", face=1)], [], mn=3.6, mood="nostalgia")])
+    X("s6", 3, [B("stadium", cam("wide", pos=[0, 3.0, -16], look=[0, 1.2, -33]), [C("ATL", 0, -22, e="stern"), C("OPPK", 0, -33.6, to=[2.4, -33.6], e="nervous")], [], mn=3.4, mood="tension",
+                  ball={"from": [0, 0.11, -23.0], "to": [-1.8, 0.8, -34.2], "a": 1.0, "b": 1.6, "arc": 0.3}, sfx=[("kick", 1.0), ("net", 1.6), ("roar", 1.6, 3.0)])])
+    X("s6", 5, [B("stadium", cam("group", "ATL", "M24", d=3.4), [C("ATL", -0.6, -27, e="laugh", wave=1), C("ATL2", 0.8, -27.2, e="laugh", wave=1), C("M24", 0.0, -26.6, e="laugh", crutch=1, wave=0.8)], [], mn=3.4, confetti=0.8, mood="triumph", sfx=[("roar", 0.0, 3.4)])])
+    X("s5", "end", [B("park", cam("two", "MKIT", "KID1", side=-1, d=2.6), [C("MKIT", 2.4, -9, e="laugh", wave=0.8), C("KID1", 1.0, -10, e="laugh")], [], mn=3.4, props=["school"], mood="nostalgia",
+                       ball={"from": [1.2, 0.11, -9.8], "to": [2.2, 0.11, -9.2], "a": 0.6, "b": 1.4}, sfx=[("kick", 0.6)])])
+    X("b05", 2, [B("corridor", cam("wide", pos=[-0.6, 1.5, 2.6], look=[1.2, 0.9, -1.5]), [C("M15", 1.2, -1.5, m="sit", y=0.0, e="nervous", look=1)], [], mn=2.8, mood="tension"),
+                 B("office", cam("single", "A15", side=1, d=1.6), OFFC(ae="pained"), [], mn=2.6, mood="tension")])
+    X("b10", 3, [B("locker", cam("group", "M24", "ATL", d=3.0), [C("M24", -0.8, -2.6, m="sit", e="nervous"), C("ATL", -2.4, -3.0, m="sit", e="stern"), C("ATL2", 1.8, -3.0, m="sit", e="stern")], [], mn=3.0, mood="tension", sfx=[("chant", 0.0, 3.0, -32)])])
+    X("b10", 2, [B("corridor", cam("wide", pos=[0.4, 1.7, 7], look=[0, 1.3, -4]), [C("DUVAL", 1.4, -1.6, to=[0.8, 6.0], e="smile"), C("A24", 0.4, -1.4, e="pained", face=1)], [], mn=3.0, mood="tension", sfx=[("steps", 0.2, 2.6)])])
+    X("b11k", 0, [B("stadium", cam("wide", pos=[0, 30, 56], look=[0, 0, -4], pos2=[0, 18, 26], look2=[0, 0, -6]), [C("AI", -0.6, -2, e="stern"), C("M24", 0.6, -2.2, e="stern")], [], mn=4.0, mood="tension", sfx=[("chant", 0.0, 4.0)])])
+    X("b12", 3, [B("stage", cam("wide", pos=[2.5, 3.5, -6], look=[0, 1.8, -15]), [C("AG", -0.6, -13.0, to=[0.4, -16.2], y=1.2, e="smile")], [], mn=3.0, crowd="up", mood="warm", sfx=[("applause", 0.0, 3.0, -24)])])
+    SHOPWALK = lambda e="pained", medal=0: B("shopr", cam("wide"), [C("MC", -3.0, 0.8, to=[2.6, 0.8], e=e, medal=medal)], [], mn=4.6, rain=1, mood="sorrow", sfx=[("steps", 0.2, 4.2)])
+    X("s2", 5, [SHOPWALK()])
+    X("s2b", 6, [SHOPWALK(medal=1)])
+    X("s6", 7, [B("stadium", cam("wide", pos=[3, 2.2, 6], look=[0, 1.0, -2]), [C("M24", 0.4, -2, m="sit", e="smile", crutch=1), C("AI", -0.4, -2.1, m="sit", e="smile")], [], mn=4.4, light="streetnight", mood="warm")])

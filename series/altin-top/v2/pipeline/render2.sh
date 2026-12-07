@@ -11,7 +11,7 @@ for x in "$@"; do
     s=$x; case $x in *_tr|*_en) s=${x%_*}; L=${x##*_};; esac
     O=$SEGD/${s}_$L.mp4; [ -s $O ] && continue
     C="AT2-${s//_/-}-$L"; T0=$(date +%s)
-    npx remotion render $B $C $SEGD/tmp_${s}_$L.mp4 --codec h264 --crf 18 --muted --concurrency 3 --gl=angle --log=error 2>&1 | tail -5
+    npx remotion render $B $C $SEGD/tmp_${s}_$L.mp4 --codec h264 --crf 20 --muted --concurrency 3 --gl=angle --log=error 2>&1 | tail -5
     if [ -s $SEGD/tmp_${s}_$L.mp4 ]; then mv $SEGD/tmp_${s}_$L.mp4 $O; echo "ok ${s}_$L $(( $(date +%s)-T0 ))s"; echo "${s}_$L|$(( $(date +%s)-T0 ))" >> /c/Users/semih/altintop/v2/render_times.txt
     else echo "FAIL ${s}_$L"; fi
     rm -rf $TEMP/puppeteer_dev_chrome_profile-* 2>/dev/null

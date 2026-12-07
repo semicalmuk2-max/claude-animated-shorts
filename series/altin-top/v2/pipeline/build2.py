@@ -62,8 +62,15 @@ SEGS = []
 def seg(name, beats, end=None, mem=False, fade_out=0, fade_in=10, q=None):
     SEGS.append({"name": name, "beats": beats, "end": end, "mem": mem, "fade_out": fade_out, "fade_in": fade_in, "q": q})
 
+EXT = []
+def ext(name, idx, beats): EXT.append((name, idx, beats))   # extra staging beats inserted before beat idx ("end" = append)
+seg.ext = ext
 from script2 import define, CARDS, NAMES, ENDS   # noqa: E402
 define(seg, B, C, cam, I)
+for name, idx, beats in sorted(EXT, key=lambda e: -1e9 if e[1] == "end" else -e[1]):
+    sg = next(x for x in SEGS if x["name"] == name)
+    if idx == "end": sg["beats"].extend(beats)
+    else: sg["beats"][idx:idx] = beats
 
 def pick(v, lang):
     if isinstance(v, tuple) and len(v) == 2 and all(isinstance(x, str) for x in v): return v[0 if lang == "tr" else 1]
@@ -74,7 +81,43 @@ def pick(v, lang):
 def sentences(txt):
     return [s.strip() for s in re.findall(r"[^.!?…]+[.!?…]*['\"’]?", clean(txt)) if s.strip()]
 
+# ---------------- pacing (v2.1): establishing shots, reaction holds, room for consequences
+PACE = dict(gap=0.55, hold=1.7, hold_choice=2.4, hold_name=0.6, quiet_mult=1.35, est=3.0)
+def paced(sg):
+    out, prev = [], None
+    q = sg["q"]; n = len(sg["beats"]); opening = "_o" in sg["name"]
+    for i, b in enumerate(sg["beats"]):
+        b = dict(b, kw=dict(b["kw"]), names=list(b["names"]))
+        mem = b["kw"].get("mem") or sg["mem"]
+        if not mem and b["set"] != "black" and (b["card"] or (prev is not None and b["set"] != prev)):
+            if b["lines"] or b["names"]:
+                kw = {k: v for k, v in b["kw"].items() if k not in ("tvvoice", "phonevoice")}
+                ecam = {"gala": {"t": "wide", "who": [], "pos": [3.4, 6.4, 3.5], "look": [-1.2, 1.0, -9]}, "stage": {"t": "wide", "who": [], "pos": [2.5, 3.5, -6], "look": [0, 1.8, -15]}}.get(b["set"], {"t": "wide", "who": []})
+                est = dict(b, cam=ecam, lines=[], names=[], ins=[], sfx=[], hold=0.0, min=PACE["est"], kw=kw)
+                if est["cam"] and b["cam"].get("t") in ("wide", "move") and "pos" in b["cam"]: est["cam"] = dict(b["cam"])
+                out.append(est); b["card"] = None
+            else:
+                b["min"] = max(b["min"], PACE["est"])
+        if mem or b["set"] == "black":
+            pass
+        elif b["lines"]:
+            last = (i == n - 1)
+            b["gap"] = max(b["gap"], PACE["gap"])
+            h = PACE["hold"]
+            if opening and not out_has_lines(out): h = PACE["hold_choice"]
+            if b["names"]: h += PACE["hold_name"]
+            if q and i == max(j for j, x in enumerate(sg["beats"]) if x["lines"]): h = 0.6
+            b["hold"] = h if h == 0.6 else max(b["hold"], h)
+        elif q and i > max([j for j, x in enumerate(sg["beats"]) if x["lines"]] or [-1]):
+            b["min"] = min(b["min"], 1.1)   # after the spoken question: a short look, then the 3 s freeze
+        else:
+            b["min"] = b["min"] * PACE["quiet_mult"]
+        out.append(b); prev = b["set"]
+    return out
+def out_has_lines(out): return any(x["lines"] for x in out)
+
 def build(sg, lang):
+    sg = dict(sg, beats=paced(sg))
     t = 0.0; shots, talk = [], {}
     cards, names, ins = [], [], []
     cues = {"seg": sg["name"], "beats": [], "voices": [], "sfx": [], "subs": [], "mem": sg["mem"]}

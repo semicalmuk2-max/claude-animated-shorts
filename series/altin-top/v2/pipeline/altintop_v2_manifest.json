@@ -1,0 +1,3986 @@
+{
+ "series": "ALTIN TOP",
+ "version": 2,
+ "subs": [
+  "tr",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "pt"
+ ],
+ "start": "B01",
+ "bond_start": 0,
+ "nodes": [
+  {
+   "id": "B01",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b01_tr.mp4",
+    "en": "at2_b01_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b01_tr.tr.vtt",
+     "en": "at2_b01_tr.en.vtt",
+     "de": "at2_b01_tr.de.vtt",
+     "es": "at2_b01_tr.es.vtt",
+     "fr": "at2_b01_tr.fr.vtt",
+     "pt": "at2_b01_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b01_en.tr.vtt",
+     "en": "at2_b01_en.en.vtt",
+     "de": "at2_b01_en.de.vtt",
+     "es": "at2_b01_en.es.vtt",
+     "fr": "at2_b01_en.fr.vtt",
+     "pt": "at2_b01_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 95.02,
+    "en": 94.14
+   },
+   "title": {
+    "tr": "Altın Küre",
+    "en": "The Golden Orb"
+   },
+   "question": {
+    "tr": "Şutu kendin mi çekeceksin, yoksa Michael'a pas mı vereceksin?",
+    "en": "Will you take the shot yourself, or pass to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Şutu kendim çekerim",
+      "en": "I'll take the shot myself"
+     },
+     "next": "B02S",
+     "bond": 0,
+     "set": [
+      "SUT"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Michael'a pas veririm",
+      "en": "I'll pass to Michael"
+     },
+     "next": "B02P",
+     "bond": 2,
+     "set": [
+      "PAS"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B02S",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b02s_tr.mp4",
+    "en": "at2_b02s_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b02s_tr.tr.vtt",
+     "en": "at2_b02s_tr.en.vtt",
+     "de": "at2_b02s_tr.de.vtt",
+     "es": "at2_b02s_tr.es.vtt",
+     "fr": "at2_b02s_tr.fr.vtt",
+     "pt": "at2_b02s_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b02s_en.tr.vtt",
+     "en": "at2_b02s_en.en.vtt",
+     "de": "at2_b02s_en.de.vtt",
+     "es": "at2_b02s_en.es.vtt",
+     "fr": "at2_b02s_en.fr.vtt",
+     "pt": "at2_b02s_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 64.11,
+    "en": 64.67
+   },
+   "title": {
+    "tr": "Banktaki Adamlar",
+    "en": "The Men on the Bench"
+   },
+   "question": {
+    "tr": "Onlara ne diyeceksin?",
+    "en": "What are you going to tell them?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael da gelsin, yoksa ben de gelmem",
+      "en": "Michael comes too, or I don't come"
+     },
+     "next": "B03_gelsin",
+     "bond": 1,
+     "set": [
+      "GELSIN"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Beni seçtiler, Michael",
+      "en": "They picked me, Michael"
+     },
+     "next": "A1",
+     "bond": -3,
+     "set": [
+      "SECTILER"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B02P",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b02p_tr.mp4",
+    "en": "at2_b02p_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b02p_tr.tr.vtt",
+     "en": "at2_b02p_tr.en.vtt",
+     "de": "at2_b02p_tr.de.vtt",
+     "es": "at2_b02p_tr.es.vtt",
+     "fr": "at2_b02p_tr.fr.vtt",
+     "pt": "at2_b02p_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b02p_en.tr.vtt",
+     "en": "at2_b02p_en.en.vtt",
+     "de": "at2_b02p_en.de.vtt",
+     "es": "at2_b02p_en.es.vtt",
+     "fr": "at2_b02p_en.fr.vtt",
+     "pt": "at2_b02p_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 64.15,
+    "en": 63.91
+   },
+   "title": {
+    "tr": "Banktaki Adamlar",
+    "en": "The Men on the Bench"
+   },
+   "question": {
+    "tr": "Söz veriyor musun?",
+    "en": "Do you promise?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Söz veriyorum",
+      "en": "I promise"
+     },
+     "next": "B03_soz",
+     "bond": 1,
+     "set": [
+      "SOZ"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Söz veremem, orada her şey değişebilir",
+      "en": "I can't promise, everything could change there"
+     },
+     "next": "B03_sozyok",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B03_gelsin",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b03_gelsin_tr.mp4",
+    "en": "at2_b03_gelsin_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b03_gelsin_tr.tr.vtt",
+     "en": "at2_b03_gelsin_tr.en.vtt",
+     "de": "at2_b03_gelsin_tr.de.vtt",
+     "es": "at2_b03_gelsin_tr.es.vtt",
+     "fr": "at2_b03_gelsin_tr.fr.vtt",
+     "pt": "at2_b03_gelsin_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b03_gelsin_en.tr.vtt",
+     "en": "at2_b03_gelsin_en.en.vtt",
+     "de": "at2_b03_gelsin_en.de.vtt",
+     "es": "at2_b03_gelsin_en.es.vtt",
+     "fr": "at2_b03_gelsin_en.fr.vtt",
+     "pt": "at2_b03_gelsin_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 81.343,
+    "en": 81.277
+   },
+   "title": {
+    "tr": "Atlas Akademisi",
+    "en": "Atlas Academy"
+   },
+   "question": {
+    "tr": "Bir itirazın var mı?",
+    "en": "Any objection?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'la oynamak istiyorum",
+      "en": "I want to play with Michael"
+     },
+     "next": "B04_itiraz",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Yok hocam, siz bilirsiniz",
+      "en": "No, coach. It's your call"
+     },
+     "next": "B04_sizbilir",
+     "bond": -1,
+     "set": [
+      "SIZBILIR"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B03_soz",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b03_soz_tr.mp4",
+    "en": "at2_b03_soz_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b03_soz_tr.tr.vtt",
+     "en": "at2_b03_soz_tr.en.vtt",
+     "de": "at2_b03_soz_tr.de.vtt",
+     "es": "at2_b03_soz_tr.es.vtt",
+     "fr": "at2_b03_soz_tr.fr.vtt",
+     "pt": "at2_b03_soz_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b03_soz_en.tr.vtt",
+     "en": "at2_b03_soz_en.en.vtt",
+     "de": "at2_b03_soz_en.de.vtt",
+     "es": "at2_b03_soz_en.es.vtt",
+     "fr": "at2_b03_soz_en.fr.vtt",
+     "pt": "at2_b03_soz_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 71.91,
+    "en": 69.977
+   },
+   "title": {
+    "tr": "Atlas Akademisi",
+    "en": "Atlas Academy"
+   },
+   "question": {
+    "tr": "Bir itirazın var mı?",
+    "en": "Any objection?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'la oynamak istiyorum",
+      "en": "I want to play with Michael"
+     },
+     "next": "B04_itiraz",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Yok hocam, siz bilirsiniz",
+      "en": "No, coach. It's your call"
+     },
+     "next": "B04_sizbilir",
+     "bond": -1,
+     "set": [
+      "SIZBILIR"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B03_sozyok",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b03_sozyok_tr.mp4",
+    "en": "at2_b03_sozyok_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b03_sozyok_tr.tr.vtt",
+     "en": "at2_b03_sozyok_tr.en.vtt",
+     "de": "at2_b03_sozyok_tr.de.vtt",
+     "es": "at2_b03_sozyok_tr.es.vtt",
+     "fr": "at2_b03_sozyok_tr.fr.vtt",
+     "pt": "at2_b03_sozyok_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b03_sozyok_en.tr.vtt",
+     "en": "at2_b03_sozyok_en.en.vtt",
+     "de": "at2_b03_sozyok_en.de.vtt",
+     "es": "at2_b03_sozyok_en.es.vtt",
+     "fr": "at2_b03_sozyok_en.fr.vtt",
+     "pt": "at2_b03_sozyok_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 76.01,
+    "en": 74.977
+   },
+   "title": {
+    "tr": "Atlas Akademisi",
+    "en": "Atlas Academy"
+   },
+   "question": {
+    "tr": "Bir itirazın var mı?",
+    "en": "Any objection?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'la oynamak istiyorum",
+      "en": "I want to play with Michael"
+     },
+     "next": "B04_itiraz",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Yok hocam, siz bilirsiniz",
+      "en": "No, coach. It's your call"
+     },
+     "next": "B04_sizbilir",
+     "bond": -1,
+     "set": [
+      "SIZBILIR"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B04_itiraz",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b04_itiraz_tr.mp4",
+    "en": "at2_b04_itiraz_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b04_itiraz_tr.tr.vtt",
+     "en": "at2_b04_itiraz_tr.en.vtt",
+     "de": "at2_b04_itiraz_tr.de.vtt",
+     "es": "at2_b04_itiraz_tr.es.vtt",
+     "fr": "at2_b04_itiraz_tr.fr.vtt",
+     "pt": "at2_b04_itiraz_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b04_itiraz_en.tr.vtt",
+     "en": "at2_b04_itiraz_en.en.vtt",
+     "de": "at2_b04_itiraz_en.de.vtt",
+     "es": "at2_b04_itiraz_en.es.vtt",
+     "fr": "at2_b04_itiraz_en.fr.vtt",
+     "pt": "at2_b04_itiraz_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 65.94,
+    "en": 65.32
+   },
+   "title": {
+    "tr": "Saklanan Sakatlık",
+    "en": "The Hidden Injury"
+   },
+   "question": {
+    "tr": "Kimseye söylemeyeceksin, değil mi?",
+    "en": "You won't tell anyone, right?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Söylemem, sır aramızda",
+      "en": "I won't tell, it stays between us"
+     },
+     "next": "B05_sus",
+     "bond": 0,
+     "set": [
+      "SAKATLIK"
+     ],
+     "branch": [
+      {
+       "if": "SOZ",
+       "next": "B05_sus_soz"
+      }
+     ]
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Stern'e söylemem lazım",
+      "en": "I have to tell Stern"
+     },
+     "next": "B05_soyle",
+     "bond": 1,
+     "set": [],
+     "branch": [
+      {
+       "if": "SOZ",
+       "next": "B05_soyle_soz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B04_sizbilir",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b04_sizbilir_tr.mp4",
+    "en": "at2_b04_sizbilir_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b04_sizbilir_tr.tr.vtt",
+     "en": "at2_b04_sizbilir_tr.en.vtt",
+     "de": "at2_b04_sizbilir_tr.de.vtt",
+     "es": "at2_b04_sizbilir_tr.es.vtt",
+     "fr": "at2_b04_sizbilir_tr.fr.vtt",
+     "pt": "at2_b04_sizbilir_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b04_sizbilir_en.tr.vtt",
+     "en": "at2_b04_sizbilir_en.en.vtt",
+     "de": "at2_b04_sizbilir_en.de.vtt",
+     "es": "at2_b04_sizbilir_en.es.vtt",
+     "fr": "at2_b04_sizbilir_en.fr.vtt",
+     "pt": "at2_b04_sizbilir_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 66.507,
+    "en": 67.32
+   },
+   "title": {
+    "tr": "Saklanan Sakatlık",
+    "en": "The Hidden Injury"
+   },
+   "question": {
+    "tr": "Kimseye söylemeyeceksin, değil mi?",
+    "en": "You won't tell anyone, right?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Söylemem, sır aramızda",
+      "en": "I won't tell, it stays between us"
+     },
+     "next": "B05_sus",
+     "bond": 0,
+     "set": [
+      "SAKATLIK"
+     ],
+     "branch": [
+      {
+       "if": "SOZ",
+       "next": "B05_sus_soz"
+      }
+     ]
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Stern'e söylemem lazım",
+      "en": "I have to tell Stern"
+     },
+     "next": "B05_soyle",
+     "bond": 1,
+     "set": [],
+     "branch": [
+      {
+       "if": "SOZ",
+       "next": "B05_soyle_soz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B05_sus",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b05_sus_tr.mp4",
+    "en": "at2_b05_sus_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b05_sus_tr.tr.vtt",
+     "en": "at2_b05_sus_tr.en.vtt",
+     "de": "at2_b05_sus_tr.de.vtt",
+     "es": "at2_b05_sus_tr.es.vtt",
+     "fr": "at2_b05_sus_tr.fr.vtt",
+     "pt": "at2_b05_sus_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b05_sus_en.tr.vtt",
+     "en": "at2_b05_sus_en.en.vtt",
+     "de": "at2_b05_sus_en.de.vtt",
+     "es": "at2_b05_sus_en.es.vtt",
+     "fr": "at2_b05_sus_en.fr.vtt",
+     "pt": "at2_b05_sus_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 57.09,
+    "en": 56.857
+   },
+   "title": {
+    "tr": "Tek Sözleşme",
+    "en": "One Contract"
+   },
+   "question": {
+    "tr": "İmzalıyor musun?",
+    "en": "Are you signing?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael olmadan imzalamam",
+      "en": "I won't sign without Michael"
+     },
+     "next": "B06",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "İmzalıyorum",
+      "en": "I'm signing"
+     },
+     "next": "A2_imza",
+     "bond": -2,
+     "set": [
+      "IMZA"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B05_sus_soz",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b05_sus_soz_tr.mp4",
+    "en": "at2_b05_sus_soz_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b05_sus_soz_tr.tr.vtt",
+     "en": "at2_b05_sus_soz_tr.en.vtt",
+     "de": "at2_b05_sus_soz_tr.de.vtt",
+     "es": "at2_b05_sus_soz_tr.es.vtt",
+     "fr": "at2_b05_sus_soz_tr.fr.vtt",
+     "pt": "at2_b05_sus_soz_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b05_sus_soz_en.tr.vtt",
+     "en": "at2_b05_sus_soz_en.en.vtt",
+     "de": "at2_b05_sus_soz_en.de.vtt",
+     "es": "at2_b05_sus_soz_en.es.vtt",
+     "fr": "at2_b05_sus_soz_en.fr.vtt",
+     "pt": "at2_b05_sus_soz_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 62.29,
+    "en": 62.057
+   },
+   "title": {
+    "tr": "Tek Sözleşme",
+    "en": "One Contract"
+   },
+   "question": {
+    "tr": "İmzalıyor musun?",
+    "en": "Are you signing?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael olmadan imzalamam",
+      "en": "I won't sign without Michael"
+     },
+     "next": "B06",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "İmzalıyorum",
+      "en": "I'm signing"
+     },
+     "next": "A2_imza_soz",
+     "bond": -3,
+     "set": [
+      "IMZA"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B05_soyle",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b05_soyle_tr.mp4",
+    "en": "at2_b05_soyle_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b05_soyle_tr.tr.vtt",
+     "en": "at2_b05_soyle_tr.en.vtt",
+     "de": "at2_b05_soyle_tr.de.vtt",
+     "es": "at2_b05_soyle_tr.es.vtt",
+     "fr": "at2_b05_soyle_tr.fr.vtt",
+     "pt": "at2_b05_soyle_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b05_soyle_en.tr.vtt",
+     "en": "at2_b05_soyle_en.en.vtt",
+     "de": "at2_b05_soyle_en.de.vtt",
+     "es": "at2_b05_soyle_en.es.vtt",
+     "fr": "at2_b05_soyle_en.fr.vtt",
+     "pt": "at2_b05_soyle_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 70.623,
+    "en": 71.657
+   },
+   "title": {
+    "tr": "Tek Sözleşme",
+    "en": "One Contract"
+   },
+   "question": {
+    "tr": "İmzalıyor musun?",
+    "en": "Are you signing?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael olmadan imzalamam",
+      "en": "I won't sign without Michael"
+     },
+     "next": "B06",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "İmzalıyorum",
+      "en": "I'm signing"
+     },
+     "next": "A2_imza",
+     "bond": -2,
+     "set": [
+      "IMZA"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B05_soyle_soz",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b05_soyle_soz_tr.mp4",
+    "en": "at2_b05_soyle_soz_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b05_soyle_soz_tr.tr.vtt",
+     "en": "at2_b05_soyle_soz_tr.en.vtt",
+     "de": "at2_b05_soyle_soz_tr.de.vtt",
+     "es": "at2_b05_soyle_soz_tr.es.vtt",
+     "fr": "at2_b05_soyle_soz_tr.fr.vtt",
+     "pt": "at2_b05_soyle_soz_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b05_soyle_soz_en.tr.vtt",
+     "en": "at2_b05_soyle_soz_en.en.vtt",
+     "de": "at2_b05_soyle_soz_en.de.vtt",
+     "es": "at2_b05_soyle_soz_en.es.vtt",
+     "fr": "at2_b05_soyle_soz_en.fr.vtt",
+     "pt": "at2_b05_soyle_soz_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 75.823,
+    "en": 76.857
+   },
+   "title": {
+    "tr": "Tek Sözleşme",
+    "en": "One Contract"
+   },
+   "question": {
+    "tr": "İmzalıyor musun?",
+    "en": "Are you signing?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael olmadan imzalamam",
+      "en": "I won't sign without Michael"
+     },
+     "next": "B06",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "İmzalıyorum",
+      "en": "I'm signing"
+     },
+     "next": "A2_imza_soz",
+     "bond": -3,
+     "set": [
+      "IMZA"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B06",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b06_tr.mp4",
+    "en": "at2_b06_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b06_tr.tr.vtt",
+     "en": "at2_b06_tr.en.vtt",
+     "de": "at2_b06_tr.de.vtt",
+     "es": "at2_b06_tr.es.vtt",
+     "fr": "at2_b06_tr.fr.vtt",
+     "pt": "at2_b06_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b06_en.tr.vtt",
+     "en": "at2_b06_en.en.vtt",
+     "de": "at2_b06_en.de.vtt",
+     "es": "at2_b06_en.es.vtt",
+     "fr": "at2_b06_en.fr.vtt",
+     "pt": "at2_b06_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 63.06,
+    "en": 61.14
+   },
+   "title": {
+    "tr": "İlk Maç",
+    "en": "The First Match"
+   },
+   "question": {
+    "tr": "Kendin mi vuracaksın, verkaç mı?",
+    "en": "Will you take it yourself, or the one-two?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Kendim vururum",
+      "en": "I'll take it myself"
+     },
+     "next": "B07_kendim",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Michael'la verkaç yaparız",
+      "en": "Michael and I will do the one-two"
+     },
+     "next": "B07_verkac",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B07_kendim",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b07_kendim_tr.mp4",
+    "en": "at2_b07_kendim_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b07_kendim_tr.tr.vtt",
+     "en": "at2_b07_kendim_tr.en.vtt",
+     "de": "at2_b07_kendim_tr.de.vtt",
+     "es": "at2_b07_kendim_tr.es.vtt",
+     "fr": "at2_b07_kendim_tr.fr.vtt",
+     "pt": "at2_b07_kendim_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b07_kendim_en.tr.vtt",
+     "en": "at2_b07_kendim_en.en.vtt",
+     "de": "at2_b07_kendim_en.de.vtt",
+     "es": "at2_b07_kendim_en.es.vtt",
+     "fr": "at2_b07_kendim_en.fr.vtt",
+     "pt": "at2_b07_kendim_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 63.027,
+    "en": 61.313
+   },
+   "title": {
+    "tr": "Imperia'nın Teklifi",
+    "en": "Imperia's Offer"
+   },
+   "question": {
+    "tr": "Imperia'ya imza atıyor musun?",
+    "en": "Are you signing with Imperia?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Atlas'ta kalırım",
+      "en": "I'll stay at Atlas"
+     },
+     "next": "B08_kal",
+     "bond": 0,
+     "set": [],
+     "branch": [
+      {
+       "if": "SAKATLIK",
+       "next": "B08_kal_s"
+      }
+     ]
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Imperia'ya giderim",
+      "en": "I'll go to Imperia"
+     },
+     "next": "B08_imp",
+     "bond": -1,
+     "set": [],
+     "branch": [
+      {
+       "if": "SAKATLIK",
+       "next": "B08_imp_s"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B07_verkac",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b07_verkac_tr.mp4",
+    "en": "at2_b07_verkac_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b07_verkac_tr.tr.vtt",
+     "en": "at2_b07_verkac_tr.en.vtt",
+     "de": "at2_b07_verkac_tr.de.vtt",
+     "es": "at2_b07_verkac_tr.es.vtt",
+     "fr": "at2_b07_verkac_tr.fr.vtt",
+     "pt": "at2_b07_verkac_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b07_verkac_en.tr.vtt",
+     "en": "at2_b07_verkac_en.en.vtt",
+     "de": "at2_b07_verkac_en.de.vtt",
+     "es": "at2_b07_verkac_en.es.vtt",
+     "fr": "at2_b07_verkac_en.fr.vtt",
+     "pt": "at2_b07_verkac_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 60.393,
+    "en": 58.78
+   },
+   "title": {
+    "tr": "Imperia'nın Teklifi",
+    "en": "Imperia's Offer"
+   },
+   "question": {
+    "tr": "Imperia'ya imza atıyor musun?",
+    "en": "Are you signing with Imperia?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Atlas'ta kalırım",
+      "en": "I'll stay at Atlas"
+     },
+     "next": "B08_kal",
+     "bond": 0,
+     "set": [],
+     "branch": [
+      {
+       "if": "SAKATLIK",
+       "next": "B08_kal_s"
+      }
+     ]
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Imperia'ya giderim",
+      "en": "I'll go to Imperia"
+     },
+     "next": "B08_imp",
+     "bond": -1,
+     "set": [],
+     "branch": [
+      {
+       "if": "SAKATLIK",
+       "next": "B08_imp_s"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B08_kal",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b08_kal_tr.mp4",
+    "en": "at2_b08_kal_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b08_kal_tr.tr.vtt",
+     "en": "at2_b08_kal_tr.en.vtt",
+     "de": "at2_b08_kal_tr.de.vtt",
+     "es": "at2_b08_kal_tr.es.vtt",
+     "fr": "at2_b08_kal_tr.fr.vtt",
+     "pt": "at2_b08_kal_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b08_kal_en.tr.vtt",
+     "en": "at2_b08_kal_en.en.vtt",
+     "de": "at2_b08_kal_en.de.vtt",
+     "es": "at2_b08_kal_en.es.vtt",
+     "fr": "at2_b08_kal_en.fr.vtt",
+     "pt": "at2_b08_kal_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 67.38,
+    "en": 67.413
+   },
+   "title": {
+    "tr": "Sakatlık",
+    "en": "The Injury"
+   },
+   "question": {
+    "tr": "Michael'ın yanında olacak mısın?",
+    "en": "Will you stand by Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ın yanındayım",
+      "en": "I'm standing by Michael"
+     },
+     "next": "B09_yan",
+     "bond": 2,
+     "set": [
+      "YANINDA"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Bu benim işim değil",
+      "en": "This isn't my business"
+     },
+     "next": "B09_degil",
+     "bond": -2,
+     "set": [
+      "DEGIL"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B08_kal_s",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b08_kal_s_tr.mp4",
+    "en": "at2_b08_kal_s_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b08_kal_s_tr.tr.vtt",
+     "en": "at2_b08_kal_s_tr.en.vtt",
+     "de": "at2_b08_kal_s_tr.de.vtt",
+     "es": "at2_b08_kal_s_tr.es.vtt",
+     "fr": "at2_b08_kal_s_tr.fr.vtt",
+     "pt": "at2_b08_kal_s_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b08_kal_s_en.tr.vtt",
+     "en": "at2_b08_kal_s_en.en.vtt",
+     "de": "at2_b08_kal_s_en.de.vtt",
+     "es": "at2_b08_kal_s_en.es.vtt",
+     "fr": "at2_b08_kal_s_en.fr.vtt",
+     "pt": "at2_b08_kal_s_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 71.48,
+    "en": 72.047
+   },
+   "title": {
+    "tr": "Sakatlık",
+    "en": "The Injury"
+   },
+   "question": {
+    "tr": "Michael'ın yanında olacak mısın?",
+    "en": "Will you stand by Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ın yanındayım",
+      "en": "I'm standing by Michael"
+     },
+     "next": "B09_yan",
+     "bond": 2,
+     "set": [
+      "YANINDA"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Bu benim işim değil",
+      "en": "This isn't my business"
+     },
+     "next": "B09_degil",
+     "bond": -2,
+     "set": [
+      "DEGIL"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B08_imp",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b08_imp_tr.mp4",
+    "en": "at2_b08_imp_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b08_imp_tr.tr.vtt",
+     "en": "at2_b08_imp_tr.en.vtt",
+     "de": "at2_b08_imp_tr.de.vtt",
+     "es": "at2_b08_imp_tr.es.vtt",
+     "fr": "at2_b08_imp_tr.fr.vtt",
+     "pt": "at2_b08_imp_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b08_imp_en.tr.vtt",
+     "en": "at2_b08_imp_en.en.vtt",
+     "de": "at2_b08_imp_en.de.vtt",
+     "es": "at2_b08_imp_en.es.vtt",
+     "fr": "at2_b08_imp_en.fr.vtt",
+     "pt": "at2_b08_imp_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 68.777,
+    "en": 69.543
+   },
+   "title": {
+    "tr": "Sakatlık",
+    "en": "The Injury"
+   },
+   "question": {
+    "tr": "Michael'ın yanında olacak mısın?",
+    "en": "Will you stand by Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ın yanındayım",
+      "en": "I'm standing by Michael"
+     },
+     "next": "B11K_yan",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Bu benim işim değil",
+      "en": "This isn't my business"
+     },
+     "next": "B11K_degil",
+     "bond": -2,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B08_imp_s",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b08_imp_s_tr.mp4",
+    "en": "at2_b08_imp_s_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b08_imp_s_tr.tr.vtt",
+     "en": "at2_b08_imp_s_tr.en.vtt",
+     "de": "at2_b08_imp_s_tr.de.vtt",
+     "es": "at2_b08_imp_s_tr.es.vtt",
+     "fr": "at2_b08_imp_s_tr.fr.vtt",
+     "pt": "at2_b08_imp_s_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b08_imp_s_en.tr.vtt",
+     "en": "at2_b08_imp_s_en.en.vtt",
+     "de": "at2_b08_imp_s_en.de.vtt",
+     "es": "at2_b08_imp_s_en.es.vtt",
+     "fr": "at2_b08_imp_s_en.fr.vtt",
+     "pt": "at2_b08_imp_s_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 72.877,
+    "en": 74.177
+   },
+   "title": {
+    "tr": "Sakatlık",
+    "en": "The Injury"
+   },
+   "question": {
+    "tr": "Michael'ın yanında olacak mısın?",
+    "en": "Will you stand by Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ın yanındayım",
+      "en": "I'm standing by Michael"
+     },
+     "next": "B11K_yan",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Bu benim işim değil",
+      "en": "This isn't my business"
+     },
+     "next": "B11K_degil",
+     "bond": -2,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B09_yan",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b09_yan_tr.mp4",
+    "en": "at2_b09_yan_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b09_yan_tr.tr.vtt",
+     "en": "at2_b09_yan_tr.en.vtt",
+     "de": "at2_b09_yan_tr.de.vtt",
+     "es": "at2_b09_yan_tr.es.vtt",
+     "fr": "at2_b09_yan_tr.fr.vtt",
+     "pt": "at2_b09_yan_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b09_yan_en.tr.vtt",
+     "en": "at2_b09_yan_en.en.vtt",
+     "de": "at2_b09_yan_en.de.vtt",
+     "es": "at2_b09_yan_en.es.vtt",
+     "fr": "at2_b09_yan_en.fr.vtt",
+     "pt": "at2_b09_yan_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 67.38,
+    "en": 66.967
+   },
+   "title": {
+    "tr": "Yarı Final Penaltısı",
+    "en": "The Semi-Final Penalty"
+   },
+   "question": {
+    "tr": "Penaltıyı bana verir misin?",
+    "en": "Will you let me take the penalty?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Al, sen at",
+      "en": "Here, you take it"
+     },
+     "next": "B10_alsen",
+     "bond": 1,
+     "set": [
+      "PENVER"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Hayır, ben atacağım",
+      "en": "No, I'm taking it"
+     },
+     "next": "B10_ben",
+     "bond": -1,
+     "set": [
+      "PENBEN"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B09_degil",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b09_degil_tr.mp4",
+    "en": "at2_b09_degil_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b09_degil_tr.tr.vtt",
+     "en": "at2_b09_degil_tr.en.vtt",
+     "de": "at2_b09_degil_tr.de.vtt",
+     "es": "at2_b09_degil_tr.es.vtt",
+     "fr": "at2_b09_degil_tr.fr.vtt",
+     "pt": "at2_b09_degil_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b09_degil_en.tr.vtt",
+     "en": "at2_b09_degil_en.en.vtt",
+     "de": "at2_b09_degil_en.de.vtt",
+     "es": "at2_b09_degil_en.es.vtt",
+     "fr": "at2_b09_degil_en.fr.vtt",
+     "pt": "at2_b09_degil_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 58.547,
+    "en": 57.733
+   },
+   "title": {
+    "tr": "Yarı Final Penaltısı",
+    "en": "The Semi-Final Penalty"
+   },
+   "question": {
+    "tr": "Penaltıyı bana verir misin?",
+    "en": "Will you let me take the penalty?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Al, sen at",
+      "en": "Here, you take it"
+     },
+     "next": "B10_alsen",
+     "bond": 1,
+     "set": [
+      "PENVER"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Hayır, ben atacağım",
+      "en": "No, I'm taking it"
+     },
+     "next": "B10_ben",
+     "bond": -1,
+     "set": [
+      "PENBEN"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B10_alsen",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b10_alsen_tr.mp4",
+    "en": "at2_b10_alsen_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b10_alsen_tr.tr.vtt",
+     "en": "at2_b10_alsen_tr.en.vtt",
+     "de": "at2_b10_alsen_tr.de.vtt",
+     "es": "at2_b10_alsen_tr.es.vtt",
+     "fr": "at2_b10_alsen_tr.fr.vtt",
+     "pt": "at2_b10_alsen_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b10_alsen_en.tr.vtt",
+     "en": "at2_b10_alsen_en.en.vtt",
+     "de": "at2_b10_alsen_en.de.vtt",
+     "es": "at2_b10_alsen_en.es.vtt",
+     "fr": "at2_b10_alsen_en.fr.vtt",
+     "pt": "at2_b10_alsen_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 62.143,
+    "en": 63.41
+   },
+   "title": {
+    "tr": "Final Öncesi",
+    "en": "Before the Final"
+   },
+   "question": {
+    "tr": "Son hücumda ne yapayım?",
+    "en": "What do I do in the last attack?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Kim boştaysa ona ver. Takım kazansın",
+      "en": "Give it to whoever's open. Let the team win"
+     },
+     "next": "B11_bos",
+     "bond": 2,
+     "set": [
+      "BOSTA"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Bana ver. Altın Küre bu golle belli olacak",
+      "en": "Give it to me. This goal decides the Golden Orb"
+     },
+     "next": "B11_banaver",
+     "bond": -2,
+     "set": [
+      "BANAVER"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B10_ben",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b10_ben_tr.mp4",
+    "en": "at2_b10_ben_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b10_ben_tr.tr.vtt",
+     "en": "at2_b10_ben_tr.en.vtt",
+     "de": "at2_b10_ben_tr.de.vtt",
+     "es": "at2_b10_ben_tr.es.vtt",
+     "fr": "at2_b10_ben_tr.fr.vtt",
+     "pt": "at2_b10_ben_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b10_ben_en.tr.vtt",
+     "en": "at2_b10_ben_en.en.vtt",
+     "de": "at2_b10_ben_en.de.vtt",
+     "es": "at2_b10_ben_en.es.vtt",
+     "fr": "at2_b10_ben_en.fr.vtt",
+     "pt": "at2_b10_ben_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 61.377,
+    "en": 62.243
+   },
+   "title": {
+    "tr": "Final Öncesi",
+    "en": "Before the Final"
+   },
+   "question": {
+    "tr": "Son hücumda ne yapayım?",
+    "en": "What do I do in the last attack?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Kim boştaysa ona ver. Takım kazansın",
+      "en": "Give it to whoever's open. Let the team win"
+     },
+     "next": "B11_bos",
+     "bond": 2,
+     "set": [
+      "BOSTA"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Bana ver. Altın Küre bu golle belli olacak",
+      "en": "Give it to me. This goal decides the Golden Orb"
+     },
+     "next": "B11_banaver",
+     "bond": -2,
+     "set": [
+      "BANAVER"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B11_bos",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11_bos_tr.mp4",
+    "en": "at2_b11_bos_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11_bos_tr.tr.vtt",
+     "en": "at2_b11_bos_tr.en.vtt",
+     "de": "at2_b11_bos_tr.de.vtt",
+     "es": "at2_b11_bos_tr.es.vtt",
+     "fr": "at2_b11_bos_tr.fr.vtt",
+     "pt": "at2_b11_bos_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11_bos_en.tr.vtt",
+     "en": "at2_b11_bos_en.en.vtt",
+     "de": "at2_b11_bos_en.de.vtt",
+     "es": "at2_b11_bos_en.es.vtt",
+     "fr": "at2_b11_bos_en.fr.vtt",
+     "pt": "at2_b11_bos_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 37.33,
+    "en": 37.67
+   },
+   "title": {
+    "tr": "Final: Son Hücum",
+    "en": "The Final: Last Attack"
+   },
+   "next": "B11N",
+   "branch": [
+    {
+     "if": "BAG>=3 && PAS",
+     "next": "B11P_pas"
+    },
+    {
+     "if": "BAG>=3",
+     "next": "B11P_sut"
+    }
+   ]
+  },
+  {
+   "id": "B11_banaver",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11_banaver_tr.mp4",
+    "en": "at2_b11_banaver_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11_banaver_tr.tr.vtt",
+     "en": "at2_b11_banaver_tr.en.vtt",
+     "de": "at2_b11_banaver_tr.de.vtt",
+     "es": "at2_b11_banaver_tr.es.vtt",
+     "fr": "at2_b11_banaver_tr.fr.vtt",
+     "pt": "at2_b11_banaver_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11_banaver_en.tr.vtt",
+     "en": "at2_b11_banaver_en.en.vtt",
+     "de": "at2_b11_banaver_en.de.vtt",
+     "es": "at2_b11_banaver_en.es.vtt",
+     "fr": "at2_b11_banaver_en.fr.vtt",
+     "pt": "at2_b11_banaver_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 37.6,
+    "en": 39.33
+   },
+   "title": {
+    "tr": "Final: Son Hücum",
+    "en": "The Final: Last Attack"
+   },
+   "next": "B11N",
+   "branch": [
+    {
+     "if": "BAG>=3 && PAS",
+     "next": "B11P_pas"
+    },
+    {
+     "if": "BAG>=3",
+     "next": "B11P_sut"
+    }
+   ]
+  },
+  {
+   "id": "B11P_pas",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11p_pas_tr.mp4",
+    "en": "at2_b11p_pas_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11p_pas_tr.tr.vtt",
+     "en": "at2_b11p_pas_tr.en.vtt",
+     "de": "at2_b11p_pas_tr.de.vtt",
+     "es": "at2_b11p_pas_tr.es.vtt",
+     "fr": "at2_b11p_pas_tr.fr.vtt",
+     "pt": "at2_b11p_pas_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11p_pas_en.tr.vtt",
+     "en": "at2_b11p_pas_en.en.vtt",
+     "de": "at2_b11p_pas_en.de.vtt",
+     "es": "at2_b11p_pas_en.es.vtt",
+     "fr": "at2_b11p_pas_en.fr.vtt",
+     "pt": "at2_b11p_pas_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 14.77,
+    "en": 15.67
+   },
+   "title": {
+    "tr": "Final: Son Hücum",
+    "en": "The Final: Last Attack"
+   },
+   "next": "B12",
+   "clips": [
+    {
+     "id": "M_P_PAS",
+     "files": {
+      "tr": "at2_m_p_pas_tr.mp4",
+      "en": "at2_m_p_pas_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_pas_tr.tr.vtt",
+       "en": "at2_m_p_pas_tr.en.vtt",
+       "de": "at2_m_p_pas_tr.de.vtt",
+       "es": "at2_m_p_pas_tr.es.vtt",
+       "fr": "at2_m_p_pas_tr.fr.vtt",
+       "pt": "at2_m_p_pas_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_pas_en.tr.vtt",
+       "en": "at2_m_p_pas_en.en.vtt",
+       "de": "at2_m_p_pas_en.de.vtt",
+       "es": "at2_m_p_pas_en.es.vtt",
+       "fr": "at2_m_p_pas_en.fr.vtt",
+       "pt": "at2_m_p_pas_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.6,
+      "en": 2.7
+     },
+     "if": "PAS"
+    },
+    {
+     "id": "M_P_GELSIN",
+     "files": {
+      "tr": "at2_m_p_gelsin_tr.mp4",
+      "en": "at2_m_p_gelsin_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_gelsin_tr.tr.vtt",
+       "en": "at2_m_p_gelsin_tr.en.vtt",
+       "de": "at2_m_p_gelsin_tr.de.vtt",
+       "es": "at2_m_p_gelsin_tr.es.vtt",
+       "fr": "at2_m_p_gelsin_tr.fr.vtt",
+       "pt": "at2_m_p_gelsin_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_gelsin_en.tr.vtt",
+       "en": "at2_m_p_gelsin_en.en.vtt",
+       "de": "at2_m_p_gelsin_en.de.vtt",
+       "es": "at2_m_p_gelsin_en.es.vtt",
+       "fr": "at2_m_p_gelsin_en.fr.vtt",
+       "pt": "at2_m_p_gelsin_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.33,
+      "en": 3.9
+     },
+     "if": "GELSIN"
+    },
+    {
+     "id": "M_P_YAN",
+     "files": {
+      "tr": "at2_m_p_yan_tr.mp4",
+      "en": "at2_m_p_yan_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_yan_tr.tr.vtt",
+       "en": "at2_m_p_yan_tr.en.vtt",
+       "de": "at2_m_p_yan_tr.de.vtt",
+       "es": "at2_m_p_yan_tr.es.vtt",
+       "fr": "at2_m_p_yan_tr.fr.vtt",
+       "pt": "at2_m_p_yan_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_yan_en.tr.vtt",
+       "en": "at2_m_p_yan_en.en.vtt",
+       "de": "at2_m_p_yan_en.de.vtt",
+       "es": "at2_m_p_yan_en.es.vtt",
+       "fr": "at2_m_p_yan_en.fr.vtt",
+       "pt": "at2_m_p_yan_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.03,
+      "en": 2.6
+     },
+     "if": "YANINDA"
+    },
+    {
+     "id": "M_P_IMZA",
+     "files": {
+      "tr": "at2_m_p_imza_tr.mp4",
+      "en": "at2_m_p_imza_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_imza_tr.tr.vtt",
+       "en": "at2_m_p_imza_tr.en.vtt",
+       "de": "at2_m_p_imza_tr.de.vtt",
+       "es": "at2_m_p_imza_tr.es.vtt",
+       "fr": "at2_m_p_imza_tr.fr.vtt",
+       "pt": "at2_m_p_imza_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_imza_en.tr.vtt",
+       "en": "at2_m_p_imza_en.en.vtt",
+       "de": "at2_m_p_imza_en.de.vtt",
+       "es": "at2_m_p_imza_en.es.vtt",
+       "fr": "at2_m_p_imza_en.fr.vtt",
+       "pt": "at2_m_p_imza_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.33,
+      "en": 3.27
+     },
+     "if": "!YANINDA"
+    },
+    {
+     "id": "M_P_BOS",
+     "files": {
+      "tr": "at2_m_p_bos_tr.mp4",
+      "en": "at2_m_p_bos_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_bos_tr.tr.vtt",
+       "en": "at2_m_p_bos_tr.en.vtt",
+       "de": "at2_m_p_bos_tr.de.vtt",
+       "es": "at2_m_p_bos_tr.es.vtt",
+       "fr": "at2_m_p_bos_tr.fr.vtt",
+       "pt": "at2_m_p_bos_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_bos_en.tr.vtt",
+       "en": "at2_m_p_bos_en.en.vtt",
+       "de": "at2_m_p_bos_en.de.vtt",
+       "es": "at2_m_p_bos_en.es.vtt",
+       "fr": "at2_m_p_bos_en.fr.vtt",
+       "pt": "at2_m_p_bos_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 4.07,
+      "en": 4.07
+     },
+     "if": "BOSTA"
+    },
+    {
+     "id": "M_P_PEN",
+     "files": {
+      "tr": "at2_m_p_pen_tr.mp4",
+      "en": "at2_m_p_pen_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_pen_tr.tr.vtt",
+       "en": "at2_m_p_pen_tr.en.vtt",
+       "de": "at2_m_p_pen_tr.de.vtt",
+       "es": "at2_m_p_pen_tr.es.vtt",
+       "fr": "at2_m_p_pen_tr.fr.vtt",
+       "pt": "at2_m_p_pen_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_pen_en.tr.vtt",
+       "en": "at2_m_p_pen_en.en.vtt",
+       "de": "at2_m_p_pen_en.de.vtt",
+       "es": "at2_m_p_pen_en.es.vtt",
+       "fr": "at2_m_p_pen_en.fr.vtt",
+       "pt": "at2_m_p_pen_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.87,
+      "en": 2.8
+     },
+     "if": "PENVER && !BOSTA"
+    }
+   ],
+   "clips_first": true
+  },
+  {
+   "id": "B11P_sut",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11p_sut_tr.mp4",
+    "en": "at2_b11p_sut_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11p_sut_tr.tr.vtt",
+     "en": "at2_b11p_sut_tr.en.vtt",
+     "de": "at2_b11p_sut_tr.de.vtt",
+     "es": "at2_b11p_sut_tr.es.vtt",
+     "fr": "at2_b11p_sut_tr.fr.vtt",
+     "pt": "at2_b11p_sut_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11p_sut_en.tr.vtt",
+     "en": "at2_b11p_sut_en.en.vtt",
+     "de": "at2_b11p_sut_en.de.vtt",
+     "es": "at2_b11p_sut_en.es.vtt",
+     "fr": "at2_b11p_sut_en.fr.vtt",
+     "pt": "at2_b11p_sut_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 14.13,
+    "en": 14.7
+   },
+   "title": {
+    "tr": "Final: Son Hücum",
+    "en": "The Final: Last Attack"
+   },
+   "next": "B12",
+   "clips": [
+    {
+     "id": "M_P_PAS",
+     "files": {
+      "tr": "at2_m_p_pas_tr.mp4",
+      "en": "at2_m_p_pas_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_pas_tr.tr.vtt",
+       "en": "at2_m_p_pas_tr.en.vtt",
+       "de": "at2_m_p_pas_tr.de.vtt",
+       "es": "at2_m_p_pas_tr.es.vtt",
+       "fr": "at2_m_p_pas_tr.fr.vtt",
+       "pt": "at2_m_p_pas_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_pas_en.tr.vtt",
+       "en": "at2_m_p_pas_en.en.vtt",
+       "de": "at2_m_p_pas_en.de.vtt",
+       "es": "at2_m_p_pas_en.es.vtt",
+       "fr": "at2_m_p_pas_en.fr.vtt",
+       "pt": "at2_m_p_pas_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.6,
+      "en": 2.7
+     },
+     "if": "PAS"
+    },
+    {
+     "id": "M_P_GELSIN",
+     "files": {
+      "tr": "at2_m_p_gelsin_tr.mp4",
+      "en": "at2_m_p_gelsin_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_gelsin_tr.tr.vtt",
+       "en": "at2_m_p_gelsin_tr.en.vtt",
+       "de": "at2_m_p_gelsin_tr.de.vtt",
+       "es": "at2_m_p_gelsin_tr.es.vtt",
+       "fr": "at2_m_p_gelsin_tr.fr.vtt",
+       "pt": "at2_m_p_gelsin_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_gelsin_en.tr.vtt",
+       "en": "at2_m_p_gelsin_en.en.vtt",
+       "de": "at2_m_p_gelsin_en.de.vtt",
+       "es": "at2_m_p_gelsin_en.es.vtt",
+       "fr": "at2_m_p_gelsin_en.fr.vtt",
+       "pt": "at2_m_p_gelsin_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.33,
+      "en": 3.9
+     },
+     "if": "GELSIN"
+    },
+    {
+     "id": "M_P_YAN",
+     "files": {
+      "tr": "at2_m_p_yan_tr.mp4",
+      "en": "at2_m_p_yan_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_yan_tr.tr.vtt",
+       "en": "at2_m_p_yan_tr.en.vtt",
+       "de": "at2_m_p_yan_tr.de.vtt",
+       "es": "at2_m_p_yan_tr.es.vtt",
+       "fr": "at2_m_p_yan_tr.fr.vtt",
+       "pt": "at2_m_p_yan_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_yan_en.tr.vtt",
+       "en": "at2_m_p_yan_en.en.vtt",
+       "de": "at2_m_p_yan_en.de.vtt",
+       "es": "at2_m_p_yan_en.es.vtt",
+       "fr": "at2_m_p_yan_en.fr.vtt",
+       "pt": "at2_m_p_yan_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.03,
+      "en": 2.6
+     },
+     "if": "YANINDA"
+    },
+    {
+     "id": "M_P_IMZA",
+     "files": {
+      "tr": "at2_m_p_imza_tr.mp4",
+      "en": "at2_m_p_imza_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_imza_tr.tr.vtt",
+       "en": "at2_m_p_imza_tr.en.vtt",
+       "de": "at2_m_p_imza_tr.de.vtt",
+       "es": "at2_m_p_imza_tr.es.vtt",
+       "fr": "at2_m_p_imza_tr.fr.vtt",
+       "pt": "at2_m_p_imza_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_imza_en.tr.vtt",
+       "en": "at2_m_p_imza_en.en.vtt",
+       "de": "at2_m_p_imza_en.de.vtt",
+       "es": "at2_m_p_imza_en.es.vtt",
+       "fr": "at2_m_p_imza_en.fr.vtt",
+       "pt": "at2_m_p_imza_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.33,
+      "en": 3.27
+     },
+     "if": "!YANINDA"
+    },
+    {
+     "id": "M_P_BOS",
+     "files": {
+      "tr": "at2_m_p_bos_tr.mp4",
+      "en": "at2_m_p_bos_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_bos_tr.tr.vtt",
+       "en": "at2_m_p_bos_tr.en.vtt",
+       "de": "at2_m_p_bos_tr.de.vtt",
+       "es": "at2_m_p_bos_tr.es.vtt",
+       "fr": "at2_m_p_bos_tr.fr.vtt",
+       "pt": "at2_m_p_bos_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_bos_en.tr.vtt",
+       "en": "at2_m_p_bos_en.en.vtt",
+       "de": "at2_m_p_bos_en.de.vtt",
+       "es": "at2_m_p_bos_en.es.vtt",
+       "fr": "at2_m_p_bos_en.fr.vtt",
+       "pt": "at2_m_p_bos_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 4.07,
+      "en": 4.07
+     },
+     "if": "BOSTA"
+    },
+    {
+     "id": "M_P_PEN",
+     "files": {
+      "tr": "at2_m_p_pen_tr.mp4",
+      "en": "at2_m_p_pen_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_p_pen_tr.tr.vtt",
+       "en": "at2_m_p_pen_tr.en.vtt",
+       "de": "at2_m_p_pen_tr.de.vtt",
+       "es": "at2_m_p_pen_tr.es.vtt",
+       "fr": "at2_m_p_pen_tr.fr.vtt",
+       "pt": "at2_m_p_pen_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_p_pen_en.tr.vtt",
+       "en": "at2_m_p_pen_en.en.vtt",
+       "de": "at2_m_p_pen_en.de.vtt",
+       "es": "at2_m_p_pen_en.es.vtt",
+       "fr": "at2_m_p_pen_en.fr.vtt",
+       "pt": "at2_m_p_pen_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.87,
+      "en": 2.8
+     },
+     "if": "PENVER && !BOSTA"
+    }
+   ],
+   "clips_first": true
+  },
+  {
+   "id": "B11N",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11n_tr.mp4",
+    "en": "at2_b11n_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11n_tr.tr.vtt",
+     "en": "at2_b11n_tr.en.vtt",
+     "de": "at2_b11n_tr.de.vtt",
+     "es": "at2_b11n_tr.es.vtt",
+     "fr": "at2_b11n_tr.fr.vtt",
+     "pt": "at2_b11n_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11n_en.tr.vtt",
+     "en": "at2_b11n_en.en.vtt",
+     "de": "at2_b11n_en.de.vtt",
+     "es": "at2_b11n_en.es.vtt",
+     "fr": "at2_b11n_en.fr.vtt",
+     "pt": "at2_b11n_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 21.97,
+    "en": 22.7
+   },
+   "title": {
+    "tr": "Final: Son Hücum",
+    "en": "The Final: Last Attack"
+   },
+   "next": "B11NQ",
+   "clips": [
+    {
+     "id": "M_N_SUT",
+     "files": {
+      "tr": "at2_m_n_sut_tr.mp4",
+      "en": "at2_m_n_sut_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_n_sut_tr.tr.vtt",
+       "en": "at2_m_n_sut_tr.en.vtt",
+       "de": "at2_m_n_sut_tr.de.vtt",
+       "es": "at2_m_n_sut_tr.es.vtt",
+       "fr": "at2_m_n_sut_tr.fr.vtt",
+       "pt": "at2_m_n_sut_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_n_sut_en.tr.vtt",
+       "en": "at2_m_n_sut_en.en.vtt",
+       "de": "at2_m_n_sut_en.de.vtt",
+       "es": "at2_m_n_sut_en.es.vtt",
+       "fr": "at2_m_n_sut_en.fr.vtt",
+       "pt": "at2_m_n_sut_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 6.47,
+      "en": 6.63
+     },
+     "if": "SUT"
+    },
+    {
+     "id": "M_N_STERN",
+     "files": {
+      "tr": "at2_m_n_stern_tr.mp4",
+      "en": "at2_m_n_stern_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_n_stern_tr.tr.vtt",
+       "en": "at2_m_n_stern_tr.en.vtt",
+       "de": "at2_m_n_stern_tr.de.vtt",
+       "es": "at2_m_n_stern_tr.es.vtt",
+       "fr": "at2_m_n_stern_tr.fr.vtt",
+       "pt": "at2_m_n_stern_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_n_stern_en.tr.vtt",
+       "en": "at2_m_n_stern_en.en.vtt",
+       "de": "at2_m_n_stern_en.de.vtt",
+       "es": "at2_m_n_stern_en.es.vtt",
+       "fr": "at2_m_n_stern_en.fr.vtt",
+       "pt": "at2_m_n_stern_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 6.07,
+      "en": 7.2
+     },
+     "if": "SIZBILIR"
+    },
+    {
+     "id": "M_N_HAST",
+     "files": {
+      "tr": "at2_m_n_hast_tr.mp4",
+      "en": "at2_m_n_hast_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_n_hast_tr.tr.vtt",
+       "en": "at2_m_n_hast_tr.en.vtt",
+       "de": "at2_m_n_hast_tr.de.vtt",
+       "es": "at2_m_n_hast_tr.es.vtt",
+       "fr": "at2_m_n_hast_tr.fr.vtt",
+       "pt": "at2_m_n_hast_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_n_hast_en.tr.vtt",
+       "en": "at2_m_n_hast_en.en.vtt",
+       "de": "at2_m_n_hast_en.de.vtt",
+       "es": "at2_m_n_hast_en.es.vtt",
+       "fr": "at2_m_n_hast_en.fr.vtt",
+       "pt": "at2_m_n_hast_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 4.87,
+      "en": 5.27
+     },
+     "if": "DEGIL"
+    },
+    {
+     "id": "M_N_PEN",
+     "files": {
+      "tr": "at2_m_n_pen_tr.mp4",
+      "en": "at2_m_n_pen_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_n_pen_tr.tr.vtt",
+       "en": "at2_m_n_pen_tr.en.vtt",
+       "de": "at2_m_n_pen_tr.de.vtt",
+       "es": "at2_m_n_pen_tr.es.vtt",
+       "fr": "at2_m_n_pen_tr.fr.vtt",
+       "pt": "at2_m_n_pen_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_n_pen_en.tr.vtt",
+       "en": "at2_m_n_pen_en.en.vtt",
+       "de": "at2_m_n_pen_en.de.vtt",
+       "es": "at2_m_n_pen_en.es.vtt",
+       "fr": "at2_m_n_pen_en.fr.vtt",
+       "pt": "at2_m_n_pen_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 5.13,
+      "en": 5.2
+     },
+     "if": "PENBEN"
+    },
+    {
+     "id": "M_N_BANA",
+     "files": {
+      "tr": "at2_m_n_bana_tr.mp4",
+      "en": "at2_m_n_bana_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_n_bana_tr.tr.vtt",
+       "en": "at2_m_n_bana_tr.en.vtt",
+       "de": "at2_m_n_bana_tr.de.vtt",
+       "es": "at2_m_n_bana_tr.es.vtt",
+       "fr": "at2_m_n_bana_tr.fr.vtt",
+       "pt": "at2_m_n_bana_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_n_bana_en.tr.vtt",
+       "en": "at2_m_n_bana_en.en.vtt",
+       "de": "at2_m_n_bana_en.de.vtt",
+       "es": "at2_m_n_bana_en.es.vtt",
+       "fr": "at2_m_n_bana_en.fr.vtt",
+       "pt": "at2_m_n_bana_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 6.97,
+      "en": 7.77
+     },
+     "if": "BANAVER"
+    }
+   ],
+   "clips_first": false
+  },
+  {
+   "id": "B11NQ",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11nq_tr.mp4",
+    "en": "at2_b11nq_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11nq_tr.tr.vtt",
+     "en": "at2_b11nq_tr.en.vtt",
+     "de": "at2_b11nq_tr.de.vtt",
+     "es": "at2_b11nq_tr.es.vtt",
+     "fr": "at2_b11nq_tr.fr.vtt",
+     "pt": "at2_b11nq_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11nq_en.tr.vtt",
+     "en": "at2_b11nq_en.en.vtt",
+     "de": "at2_b11nq_en.de.vtt",
+     "es": "at2_b11nq_en.es.vtt",
+     "fr": "at2_b11nq_en.fr.vtt",
+     "pt": "at2_b11nq_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 6.02,
+    "en": 5.7
+   },
+   "title": {
+    "tr": "Final: Son Hücum",
+    "en": "The Final: Last Attack"
+   },
+   "question": {
+    "tr": "Michael'dan özür dileyecek misin?",
+    "en": "Will you apologise to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Özür dilerim, haklısın",
+      "en": "I'm sorry, you're right"
+     },
+     "next": "B12_ozur",
+     "bond": 2,
+     "set": [
+      "OZUR"
+     ],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Kupayı kazandık, bunu büyütme",
+      "en": "We won the cup, don't make a big deal of it"
+     },
+     "next": "B12_buyutme",
+     "bond": -1,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b12_tr.mp4",
+    "en": "at2_b12_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b12_tr.tr.vtt",
+     "en": "at2_b12_tr.en.vtt",
+     "de": "at2_b12_tr.de.vtt",
+     "es": "at2_b12_tr.es.vtt",
+     "fr": "at2_b12_tr.fr.vtt",
+     "pt": "at2_b12_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b12_en.tr.vtt",
+     "en": "at2_b12_en.en.vtt",
+     "de": "at2_b12_en.de.vtt",
+     "es": "at2_b12_en.es.vtt",
+     "fr": "at2_b12_en.fr.vtt",
+     "pt": "at2_b12_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 50.12,
+    "en": 50.2
+   },
+   "title": {
+    "tr": "Altın Küre",
+    "en": "The Golden Orb"
+   },
+   "question": {
+    "tr": "Konuşmanda Michael'ı sahneye çağıracak mısın?",
+    "en": "In your speech, will you call Michael up to the stage?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ı sahneye çağırırım",
+      "en": "I'll call Michael up to the stage"
+     },
+     "next": "S1",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Sadece kendi hikâyemi anlatırım",
+      "en": "I'll only tell my own story"
+     },
+     "next": "S2",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B12_ozur",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b12_ozur_tr.mp4",
+    "en": "at2_b12_ozur_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b12_ozur_tr.tr.vtt",
+     "en": "at2_b12_ozur_tr.en.vtt",
+     "de": "at2_b12_ozur_tr.de.vtt",
+     "es": "at2_b12_ozur_tr.es.vtt",
+     "fr": "at2_b12_ozur_tr.fr.vtt",
+     "pt": "at2_b12_ozur_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b12_ozur_en.tr.vtt",
+     "en": "at2_b12_ozur_en.en.vtt",
+     "de": "at2_b12_ozur_en.de.vtt",
+     "es": "at2_b12_ozur_en.es.vtt",
+     "fr": "at2_b12_ozur_en.fr.vtt",
+     "pt": "at2_b12_ozur_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 61.72,
+    "en": 61.8
+   },
+   "title": {
+    "tr": "Altın Küre",
+    "en": "The Golden Orb"
+   },
+   "question": {
+    "tr": "Konuşmanda Michael'ı sahneye çağıracak mısın?",
+    "en": "In your speech, will you call Michael up to the stage?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ı sahneye çağırırım",
+      "en": "I'll call Michael up to the stage"
+     },
+     "next": "S3",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Sadece kendi hikâyemi anlatırım",
+      "en": "I'll only tell my own story"
+     },
+     "next": "S2",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B12_buyutme",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b12_buyutme_tr.mp4",
+    "en": "at2_b12_buyutme_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b12_buyutme_tr.tr.vtt",
+     "en": "at2_b12_buyutme_tr.en.vtt",
+     "de": "at2_b12_buyutme_tr.de.vtt",
+     "es": "at2_b12_buyutme_tr.es.vtt",
+     "fr": "at2_b12_buyutme_tr.fr.vtt",
+     "pt": "at2_b12_buyutme_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b12_buyutme_en.tr.vtt",
+     "en": "at2_b12_buyutme_en.en.vtt",
+     "de": "at2_b12_buyutme_en.de.vtt",
+     "es": "at2_b12_buyutme_en.es.vtt",
+     "fr": "at2_b12_buyutme_en.fr.vtt",
+     "pt": "at2_b12_buyutme_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 63.22,
+    "en": 64.0
+   },
+   "title": {
+    "tr": "Altın Küre",
+    "en": "The Golden Orb"
+   },
+   "question": {
+    "tr": "Konuşmanda Michael'ı sahneye çağıracak mısın?",
+    "en": "In your speech, will you call Michael up to the stage?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ı sahneye çağırırım",
+      "en": "I'll call Michael up to the stage"
+     },
+     "next": "S2B",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Sadece kendi hikâyemi anlatırım",
+      "en": "I'll only tell my own story"
+     },
+     "next": "S2",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B11K_yan",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11k_yan_tr.mp4",
+    "en": "at2_b11k_yan_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11k_yan_tr.tr.vtt",
+     "en": "at2_b11k_yan_tr.en.vtt",
+     "de": "at2_b11k_yan_tr.de.vtt",
+     "es": "at2_b11k_yan_tr.es.vtt",
+     "fr": "at2_b11k_yan_tr.fr.vtt",
+     "pt": "at2_b11k_yan_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11k_yan_en.tr.vtt",
+     "en": "at2_b11k_yan_en.en.vtt",
+     "de": "at2_b11k_yan_en.de.vtt",
+     "es": "at2_b11k_yan_en.es.vtt",
+     "fr": "at2_b11k_yan_en.fr.vtt",
+     "pt": "at2_b11k_yan_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 69.22,
+    "en": 66.833
+   },
+   "title": {
+    "tr": "Final: Karşı Karşıya",
+    "en": "The Final: Face to Face"
+   },
+   "question": {
+    "tr": "Topu taca atıp oyunu durduracak mısın?",
+    "en": "Will you kick the ball out and stop the game?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Topu taca at",
+      "en": "Kick the ball out"
+     },
+     "next": "S6",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Devam et, golü at",
+      "en": "Play on and score"
+     },
+     "next": "S7",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "B11K_degil",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_b11k_degil_tr.mp4",
+    "en": "at2_b11k_degil_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_b11k_degil_tr.tr.vtt",
+     "en": "at2_b11k_degil_tr.en.vtt",
+     "de": "at2_b11k_degil_tr.de.vtt",
+     "es": "at2_b11k_degil_tr.es.vtt",
+     "fr": "at2_b11k_degil_tr.fr.vtt",
+     "pt": "at2_b11k_degil_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_b11k_degil_en.tr.vtt",
+     "en": "at2_b11k_degil_en.en.vtt",
+     "de": "at2_b11k_degil_en.de.vtt",
+     "es": "at2_b11k_degil_en.es.vtt",
+     "fr": "at2_b11k_degil_en.fr.vtt",
+     "pt": "at2_b11k_degil_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 57.42,
+    "en": 55.267
+   },
+   "title": {
+    "tr": "Final: Karşı Karşıya",
+    "en": "The Final: Face to Face"
+   },
+   "question": {
+    "tr": "Topu taca atıp oyunu durduracak mısın?",
+    "en": "Will you kick the ball out and stop the game?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Topu taca at",
+      "en": "Kick the ball out"
+     },
+     "next": "S6",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Devam et, golü at",
+      "en": "Play on and score"
+     },
+     "next": "S7",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A1",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a1_tr.mp4",
+    "en": "at2_a1_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a1_tr.tr.vtt",
+     "en": "at2_a1_tr.en.vtt",
+     "de": "at2_a1_tr.de.vtt",
+     "es": "at2_a1_tr.es.vtt",
+     "fr": "at2_a1_tr.fr.vtt",
+     "pt": "at2_a1_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a1_en.tr.vtt",
+     "en": "at2_a1_en.en.vtt",
+     "de": "at2_a1_en.de.vtt",
+     "es": "at2_a1_en.es.vtt",
+     "fr": "at2_a1_en.fr.vtt",
+     "pt": "at2_a1_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 68.983,
+    "en": 69.163
+   },
+   "title": {
+    "tr": "Sesli Mesaj",
+    "en": "The Voice Message"
+   },
+   "question": {
+    "tr": "Michael'ın mesajına cevap verecek misin?",
+    "en": "Will you answer Michael's message?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Cevap veririm",
+      "en": "I'll answer"
+     },
+     "next": "A2_cevap",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Görmezden gelirim",
+      "en": "I'll ignore it"
+     },
+     "next": "A2_gormez",
+     "bond": -1,
+     "set": [
+      "GORMEZ"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A2_cevap",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a2_cevap_tr.mp4",
+    "en": "at2_a2_cevap_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a2_cevap_tr.tr.vtt",
+     "en": "at2_a2_cevap_tr.en.vtt",
+     "de": "at2_a2_cevap_tr.de.vtt",
+     "es": "at2_a2_cevap_tr.es.vtt",
+     "fr": "at2_a2_cevap_tr.fr.vtt",
+     "pt": "at2_a2_cevap_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a2_cevap_en.tr.vtt",
+     "en": "at2_a2_cevap_en.en.vtt",
+     "de": "at2_a2_cevap_en.de.vtt",
+     "es": "at2_a2_cevap_en.es.vtt",
+     "fr": "at2_a2_cevap_en.fr.vtt",
+     "pt": "at2_a2_cevap_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 84.883,
+    "en": 85.757
+   },
+   "title": {
+    "tr": "Fabrika Kapandı",
+    "en": "The Factory Closed"
+   },
+   "question": {
+    "tr": "Otobüsü durdurup Michael'ın yanına inecek misin?",
+    "en": "Will you stop the bus and go to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Otobüsü durdurur, inerim",
+      "en": "I'll stop the bus and get off"
+     },
+     "next": "A3_in",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Otobüste kalırım",
+      "en": "I'll stay on the bus"
+     },
+     "next": "A3_kal",
+     "bond": -1,
+     "set": [
+      "OTOBUS"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A2_gormez",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a2_gormez_tr.mp4",
+    "en": "at2_a2_gormez_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a2_gormez_tr.tr.vtt",
+     "en": "at2_a2_gormez_tr.en.vtt",
+     "de": "at2_a2_gormez_tr.de.vtt",
+     "es": "at2_a2_gormez_tr.es.vtt",
+     "fr": "at2_a2_gormez_tr.fr.vtt",
+     "pt": "at2_a2_gormez_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a2_gormez_en.tr.vtt",
+     "en": "at2_a2_gormez_en.en.vtt",
+     "de": "at2_a2_gormez_en.de.vtt",
+     "es": "at2_a2_gormez_en.es.vtt",
+     "fr": "at2_a2_gormez_en.fr.vtt",
+     "pt": "at2_a2_gormez_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 81.517,
+    "en": 82.157
+   },
+   "title": {
+    "tr": "Fabrika Kapandı",
+    "en": "The Factory Closed"
+   },
+   "question": {
+    "tr": "Otobüsü durdurup Michael'ın yanına inecek misin?",
+    "en": "Will you stop the bus and go to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Otobüsü durdurur, inerim",
+      "en": "I'll stop the bus and get off"
+     },
+     "next": "A3_in",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Otobüste kalırım",
+      "en": "I'll stay on the bus"
+     },
+     "next": "A3_kal",
+     "bond": -1,
+     "set": [
+      "OTOBUS"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A2_imza",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a2_imza_tr.mp4",
+    "en": "at2_a2_imza_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a2_imza_tr.tr.vtt",
+     "en": "at2_a2_imza_tr.en.vtt",
+     "de": "at2_a2_imza_tr.de.vtt",
+     "es": "at2_a2_imza_tr.es.vtt",
+     "fr": "at2_a2_imza_tr.fr.vtt",
+     "pt": "at2_a2_imza_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a2_imza_en.tr.vtt",
+     "en": "at2_a2_imza_en.en.vtt",
+     "de": "at2_a2_imza_en.de.vtt",
+     "es": "at2_a2_imza_en.es.vtt",
+     "fr": "at2_a2_imza_en.fr.vtt",
+     "pt": "at2_a2_imza_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 88.05,
+    "en": 89.09
+   },
+   "title": {
+    "tr": "Fabrika Kapandı",
+    "en": "The Factory Closed"
+   },
+   "question": {
+    "tr": "Otobüsü durdurup Michael'ın yanına inecek misin?",
+    "en": "Will you stop the bus and go to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Otobüsü durdurur, inerim",
+      "en": "I'll stop the bus and get off"
+     },
+     "next": "A3_in",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Otobüste kalırım",
+      "en": "I'll stay on the bus"
+     },
+     "next": "A3_kal",
+     "bond": -1,
+     "set": [
+      "OTOBUS"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A2_imza_soz",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a2_imza_soz_tr.mp4",
+    "en": "at2_a2_imza_soz_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a2_imza_soz_tr.tr.vtt",
+     "en": "at2_a2_imza_soz_tr.en.vtt",
+     "de": "at2_a2_imza_soz_tr.de.vtt",
+     "es": "at2_a2_imza_soz_tr.es.vtt",
+     "fr": "at2_a2_imza_soz_tr.fr.vtt",
+     "pt": "at2_a2_imza_soz_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a2_imza_soz_en.tr.vtt",
+     "en": "at2_a2_imza_soz_en.en.vtt",
+     "de": "at2_a2_imza_soz_en.de.vtt",
+     "es": "at2_a2_imza_soz_en.es.vtt",
+     "fr": "at2_a2_imza_soz_en.fr.vtt",
+     "pt": "at2_a2_imza_soz_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 88.717,
+    "en": 89.19
+   },
+   "title": {
+    "tr": "Fabrika Kapandı",
+    "en": "The Factory Closed"
+   },
+   "question": {
+    "tr": "Otobüsü durdurup Michael'ın yanına inecek misin?",
+    "en": "Will you stop the bus and go to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Otobüsü durdurur, inerim",
+      "en": "I'll stop the bus and get off"
+     },
+     "next": "A3_in",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Otobüste kalırım",
+      "en": "I'll stay on the bus"
+     },
+     "next": "A3_kal",
+     "bond": -1,
+     "set": [
+      "OTOBUS"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A3_in",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a3_in_tr.mp4",
+    "en": "at2_a3_in_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a3_in_tr.tr.vtt",
+     "en": "at2_a3_in_tr.en.vtt",
+     "de": "at2_a3_in_tr.de.vtt",
+     "es": "at2_a3_in_tr.es.vtt",
+     "fr": "at2_a3_in_tr.fr.vtt",
+     "pt": "at2_a3_in_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a3_in_en.tr.vtt",
+     "en": "at2_a3_in_en.en.vtt",
+     "de": "at2_a3_in_en.de.vtt",
+     "es": "at2_a3_in_en.es.vtt",
+     "fr": "at2_a3_in_en.fr.vtt",
+     "pt": "at2_a3_in_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 66.947,
+    "en": 67.673
+   },
+   "title": {
+    "tr": "Stadyum Kapısı",
+    "en": "The Stadium Gate"
+   },
+   "question": {
+    "tr": "Michael'ı içeri alalım mı?",
+    "en": "Shall we let Michael in?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Evet, onu içeri alın",
+      "en": "Yes, let him in"
+     },
+     "next": "A4_alin",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Şimdi olmaz, maçım var",
+      "en": "Not now, I have a match"
+     },
+     "next": "A4_olmaz",
+     "bond": -1,
+     "set": [
+      "SIMDI"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A3_kal",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a3_kal_tr.mp4",
+    "en": "at2_a3_kal_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a3_kal_tr.tr.vtt",
+     "en": "at2_a3_kal_tr.en.vtt",
+     "de": "at2_a3_kal_tr.de.vtt",
+     "es": "at2_a3_kal_tr.es.vtt",
+     "fr": "at2_a3_kal_tr.fr.vtt",
+     "pt": "at2_a3_kal_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a3_kal_en.tr.vtt",
+     "en": "at2_a3_kal_en.en.vtt",
+     "de": "at2_a3_kal_en.de.vtt",
+     "es": "at2_a3_kal_en.es.vtt",
+     "fr": "at2_a3_kal_en.fr.vtt",
+     "pt": "at2_a3_kal_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 60.313,
+    "en": 60.473
+   },
+   "title": {
+    "tr": "Stadyum Kapısı",
+    "en": "The Stadium Gate"
+   },
+   "question": {
+    "tr": "Michael'ı içeri alalım mı?",
+    "en": "Shall we let Michael in?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Evet, onu içeri alın",
+      "en": "Yes, let him in"
+     },
+     "next": "A4_alin",
+     "bond": 1,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Şimdi olmaz, maçım var",
+      "en": "Not now, I have a match"
+     },
+     "next": "A4_olmaz",
+     "bond": -1,
+     "set": [
+      "SIMDI"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A4_alin",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a4_alin_tr.mp4",
+    "en": "at2_a4_alin_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a4_alin_tr.tr.vtt",
+     "en": "at2_a4_alin_tr.en.vtt",
+     "de": "at2_a4_alin_tr.de.vtt",
+     "es": "at2_a4_alin_tr.es.vtt",
+     "fr": "at2_a4_alin_tr.fr.vtt",
+     "pt": "at2_a4_alin_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a4_alin_en.tr.vtt",
+     "en": "at2_a4_alin_en.en.vtt",
+     "de": "at2_a4_alin_en.de.vtt",
+     "es": "at2_a4_alin_en.es.vtt",
+     "fr": "at2_a4_alin_en.fr.vtt",
+     "pt": "at2_a4_alin_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 66.6,
+    "en": 67.187
+   },
+   "title": {
+    "tr": "Canlı Yayın",
+    "en": "Live on TV"
+   },
+   "question": {
+    "tr": "Parktaki golü nasıl anlatacaksın?",
+    "en": "How will you tell the story of the goal in the park?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ın boş olduğunu anlatırım",
+      "en": "I'll say Michael was wide open"
+     },
+     "next": "A5_anlat",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Golü tek başıma attım derim",
+      "en": "I'll say I scored it on my own"
+     },
+     "next": "A5_tek",
+     "bond": -1,
+     "set": [
+      "TEK"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A4_olmaz",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a4_olmaz_tr.mp4",
+    "en": "at2_a4_olmaz_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a4_olmaz_tr.tr.vtt",
+     "en": "at2_a4_olmaz_tr.en.vtt",
+     "de": "at2_a4_olmaz_tr.de.vtt",
+     "es": "at2_a4_olmaz_tr.es.vtt",
+     "fr": "at2_a4_olmaz_tr.fr.vtt",
+     "pt": "at2_a4_olmaz_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a4_olmaz_en.tr.vtt",
+     "en": "at2_a4_olmaz_en.en.vtt",
+     "de": "at2_a4_olmaz_en.de.vtt",
+     "es": "at2_a4_olmaz_en.es.vtt",
+     "fr": "at2_a4_olmaz_en.fr.vtt",
+     "pt": "at2_a4_olmaz_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 67.633,
+    "en": 68.453
+   },
+   "title": {
+    "tr": "Canlı Yayın",
+    "en": "Live on TV"
+   },
+   "question": {
+    "tr": "Parktaki golü nasıl anlatacaksın?",
+    "en": "How will you tell the story of the goal in the park?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Michael'ın boş olduğunu anlatırım",
+      "en": "I'll say Michael was wide open"
+     },
+     "next": "A5_anlat",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Golü tek başıma attım derim",
+      "en": "I'll say I scored it on my own"
+     },
+     "next": "A5_tek",
+     "bond": -1,
+     "set": [
+      "TEK"
+     ],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A5_anlat",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a5_anlat_tr.mp4",
+    "en": "at2_a5_anlat_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a5_anlat_tr.tr.vtt",
+     "en": "at2_a5_anlat_tr.en.vtt",
+     "de": "at2_a5_anlat_tr.de.vtt",
+     "es": "at2_a5_anlat_tr.es.vtt",
+     "fr": "at2_a5_anlat_tr.fr.vtt",
+     "pt": "at2_a5_anlat_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a5_anlat_en.tr.vtt",
+     "en": "at2_a5_anlat_en.en.vtt",
+     "de": "at2_a5_anlat_en.de.vtt",
+     "es": "at2_a5_anlat_en.es.vtt",
+     "fr": "at2_a5_anlat_en.fr.vtt",
+     "pt": "at2_a5_anlat_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 73.487,
+    "en": 74.767
+   },
+   "title": {
+    "tr": "Yardım Gecesi",
+    "en": "The Charity Night"
+   },
+   "question": {
+    "tr": "Bana yardım eder misin?",
+    "en": "Will you help me?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Yardım ederim",
+      "en": "I'll help"
+     },
+     "next": "S8",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Herkese yardım edemem, Michael",
+      "en": "I can't help everyone, Michael"
+     },
+     "next": "A6",
+     "bond": -2,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A5_tek",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a5_tek_tr.mp4",
+    "en": "at2_a5_tek_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a5_tek_tr.tr.vtt",
+     "en": "at2_a5_tek_tr.en.vtt",
+     "de": "at2_a5_tek_tr.de.vtt",
+     "es": "at2_a5_tek_tr.es.vtt",
+     "fr": "at2_a5_tek_tr.fr.vtt",
+     "pt": "at2_a5_tek_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a5_tek_en.tr.vtt",
+     "en": "at2_a5_tek_en.en.vtt",
+     "de": "at2_a5_tek_en.de.vtt",
+     "es": "at2_a5_tek_en.es.vtt",
+     "fr": "at2_a5_tek_en.fr.vtt",
+     "pt": "at2_a5_tek_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 69.92,
+    "en": 71.367
+   },
+   "title": {
+    "tr": "Yardım Gecesi",
+    "en": "The Charity Night"
+   },
+   "question": {
+    "tr": "Bana yardım eder misin?",
+    "en": "Will you help me?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Yardım ederim",
+      "en": "I'll help"
+     },
+     "next": "S8",
+     "bond": 2,
+     "set": [],
+     "branch": []
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Herkese yardım edemem, Michael",
+      "en": "I can't help everyone, Michael"
+     },
+     "next": "A6",
+     "bond": -2,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a6_tr.mp4",
+    "en": "at2_a6_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a6_tr.tr.vtt",
+     "en": "at2_a6_tr.en.vtt",
+     "de": "at2_a6_tr.de.vtt",
+     "es": "at2_a6_tr.es.vtt",
+     "fr": "at2_a6_tr.fr.vtt",
+     "pt": "at2_a6_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a6_en.tr.vtt",
+     "en": "at2_a6_en.en.vtt",
+     "de": "at2_a6_en.de.vtt",
+     "es": "at2_a6_en.es.vtt",
+     "fr": "at2_a6_en.fr.vtt",
+     "pt": "at2_a6_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 76.6,
+    "en": 77.4
+   },
+   "title": {
+    "tr": "Ara Sokak",
+    "en": "The Alley"
+   },
+   "next": "A6Q",
+   "clips": [
+    {
+     "id": "M_A_SECTILER",
+     "files": {
+      "tr": "at2_m_a_sectiler_tr.mp4",
+      "en": "at2_m_a_sectiler_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_sectiler_tr.tr.vtt",
+       "en": "at2_m_a_sectiler_tr.en.vtt",
+       "de": "at2_m_a_sectiler_tr.de.vtt",
+       "es": "at2_m_a_sectiler_tr.es.vtt",
+       "fr": "at2_m_a_sectiler_tr.fr.vtt",
+       "pt": "at2_m_a_sectiler_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_sectiler_en.tr.vtt",
+       "en": "at2_m_a_sectiler_en.en.vtt",
+       "de": "at2_m_a_sectiler_en.de.vtt",
+       "es": "at2_m_a_sectiler_en.es.vtt",
+       "fr": "at2_m_a_sectiler_en.fr.vtt",
+       "pt": "at2_m_a_sectiler_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.57,
+      "en": 3.67
+     },
+     "if": "SECTILER"
+    },
+    {
+     "id": "M_A_IMZA",
+     "files": {
+      "tr": "at2_m_a_imza_tr.mp4",
+      "en": "at2_m_a_imza_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_imza_tr.tr.vtt",
+       "en": "at2_m_a_imza_tr.en.vtt",
+       "de": "at2_m_a_imza_tr.de.vtt",
+       "es": "at2_m_a_imza_tr.es.vtt",
+       "fr": "at2_m_a_imza_tr.fr.vtt",
+       "pt": "at2_m_a_imza_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_imza_en.tr.vtt",
+       "en": "at2_m_a_imza_en.en.vtt",
+       "de": "at2_m_a_imza_en.de.vtt",
+       "es": "at2_m_a_imza_en.es.vtt",
+       "fr": "at2_m_a_imza_en.fr.vtt",
+       "pt": "at2_m_a_imza_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.6,
+      "en": 2.6
+     },
+     "if": "IMZA"
+    },
+    {
+     "id": "M_A_GORMEZ",
+     "files": {
+      "tr": "at2_m_a_gormez_tr.mp4",
+      "en": "at2_m_a_gormez_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_gormez_tr.tr.vtt",
+       "en": "at2_m_a_gormez_tr.en.vtt",
+       "de": "at2_m_a_gormez_tr.de.vtt",
+       "es": "at2_m_a_gormez_tr.es.vtt",
+       "fr": "at2_m_a_gormez_tr.fr.vtt",
+       "pt": "at2_m_a_gormez_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_gormez_en.tr.vtt",
+       "en": "at2_m_a_gormez_en.en.vtt",
+       "de": "at2_m_a_gormez_en.de.vtt",
+       "es": "at2_m_a_gormez_en.es.vtt",
+       "fr": "at2_m_a_gormez_en.fr.vtt",
+       "pt": "at2_m_a_gormez_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.6,
+      "en": 2.6
+     },
+     "if": "GORMEZ"
+    },
+    {
+     "id": "M_A_OTOBUS",
+     "files": {
+      "tr": "at2_m_a_otobus_tr.mp4",
+      "en": "at2_m_a_otobus_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_otobus_tr.tr.vtt",
+       "en": "at2_m_a_otobus_tr.en.vtt",
+       "de": "at2_m_a_otobus_tr.de.vtt",
+       "es": "at2_m_a_otobus_tr.es.vtt",
+       "fr": "at2_m_a_otobus_tr.fr.vtt",
+       "pt": "at2_m_a_otobus_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_otobus_en.tr.vtt",
+       "en": "at2_m_a_otobus_en.en.vtt",
+       "de": "at2_m_a_otobus_en.de.vtt",
+       "es": "at2_m_a_otobus_en.es.vtt",
+       "fr": "at2_m_a_otobus_en.fr.vtt",
+       "pt": "at2_m_a_otobus_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.4,
+      "en": 2.4
+     },
+     "if": "OTOBUS"
+    },
+    {
+     "id": "M_A_SIMDI",
+     "files": {
+      "tr": "at2_m_a_simdi_tr.mp4",
+      "en": "at2_m_a_simdi_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_simdi_tr.tr.vtt",
+       "en": "at2_m_a_simdi_tr.en.vtt",
+       "de": "at2_m_a_simdi_tr.de.vtt",
+       "es": "at2_m_a_simdi_tr.es.vtt",
+       "fr": "at2_m_a_simdi_tr.fr.vtt",
+       "pt": "at2_m_a_simdi_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_simdi_en.tr.vtt",
+       "en": "at2_m_a_simdi_en.en.vtt",
+       "de": "at2_m_a_simdi_en.de.vtt",
+       "es": "at2_m_a_simdi_en.es.vtt",
+       "fr": "at2_m_a_simdi_en.fr.vtt",
+       "pt": "at2_m_a_simdi_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 2.93,
+      "en": 3.17
+     },
+     "if": "SIMDI"
+    },
+    {
+     "id": "M_A_TEK",
+     "files": {
+      "tr": "at2_m_a_tek_tr.mp4",
+      "en": "at2_m_a_tek_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_tek_tr.tr.vtt",
+       "en": "at2_m_a_tek_tr.en.vtt",
+       "de": "at2_m_a_tek_tr.de.vtt",
+       "es": "at2_m_a_tek_tr.es.vtt",
+       "fr": "at2_m_a_tek_tr.fr.vtt",
+       "pt": "at2_m_a_tek_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_tek_en.tr.vtt",
+       "en": "at2_m_a_tek_en.en.vtt",
+       "de": "at2_m_a_tek_en.de.vtt",
+       "es": "at2_m_a_tek_en.es.vtt",
+       "fr": "at2_m_a_tek_en.fr.vtt",
+       "pt": "at2_m_a_tek_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 5.7,
+      "en": 5.93
+     },
+     "if": "TEK"
+    },
+    {
+     "id": "M_A_HERKESE",
+     "files": {
+      "tr": "at2_m_a_herkese_tr.mp4",
+      "en": "at2_m_a_herkese_en.mp4"
+     },
+     "subs": {
+      "tr": {
+       "tr": "at2_m_a_herkese_tr.tr.vtt",
+       "en": "at2_m_a_herkese_tr.en.vtt",
+       "de": "at2_m_a_herkese_tr.de.vtt",
+       "es": "at2_m_a_herkese_tr.es.vtt",
+       "fr": "at2_m_a_herkese_tr.fr.vtt",
+       "pt": "at2_m_a_herkese_tr.pt.vtt"
+      },
+      "en": {
+       "tr": "at2_m_a_herkese_en.tr.vtt",
+       "en": "at2_m_a_herkese_en.en.vtt",
+       "de": "at2_m_a_herkese_en.de.vtt",
+       "es": "at2_m_a_herkese_en.es.vtt",
+       "fr": "at2_m_a_herkese_en.fr.vtt",
+       "pt": "at2_m_a_herkese_en.pt.vtt"
+      }
+     },
+     "stop_time": {
+      "tr": 3.4,
+      "en": 3.27
+     }
+    }
+   ],
+   "clips_first": false
+  },
+  {
+   "id": "A6Q",
+   "kind": "ep",
+   "files": {
+    "tr": "at2_a6q_tr.mp4",
+    "en": "at2_a6q_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_a6q_tr.tr.vtt",
+     "en": "at2_a6q_tr.en.vtt",
+     "de": "at2_a6q_tr.de.vtt",
+     "es": "at2_a6q_tr.es.vtt",
+     "fr": "at2_a6q_tr.fr.vtt",
+     "pt": "at2_a6q_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_a6q_en.tr.vtt",
+     "en": "at2_a6q_en.en.vtt",
+     "de": "at2_a6q_en.de.vtt",
+     "es": "at2_a6q_en.es.vtt",
+     "fr": "at2_a6q_en.fr.vtt",
+     "pt": "at2_a6q_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 13.22,
+    "en": 13.7
+   },
+   "title": {
+    "tr": "Ara Sokak",
+    "en": "The Alley"
+   },
+   "question": {
+    "tr": "Michael'dan özür dileyecek misin?",
+    "en": "Will you apologise to Michael?"
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": {
+      "tr": "Özür dilerim, haksızdım",
+      "en": "I'm sorry, I was wrong"
+     },
+     "next": "S4G",
+     "bond": 0,
+     "set": [],
+     "branch": [
+      {
+       "if": "BAG>=-3",
+       "next": "S5"
+      }
+     ]
+    },
+    {
+     "key": "b",
+     "label": {
+      "tr": "Ben çalıştım, sen vazgeçtin",
+      "en": "I worked. You gave up"
+     },
+     "next": "S4",
+     "bond": 0,
+     "set": [],
+     "branch": []
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s1_tr.mp4",
+    "en": "at2_s1_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s1_tr.tr.vtt",
+     "en": "at2_s1_tr.en.vtt",
+     "de": "at2_s1_tr.de.vtt",
+     "es": "at2_s1_tr.es.vtt",
+     "fr": "at2_s1_tr.fr.vtt",
+     "pt": "at2_s1_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s1_en.tr.vtt",
+     "en": "at2_s1_en.en.vtt",
+     "de": "at2_s1_en.de.vtt",
+     "es": "at2_s1_en.es.vtt",
+     "fr": "at2_s1_en.fr.vtt",
+     "pt": "at2_s1_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 45.47,
+    "en": 45.7
+   },
+   "title": {
+    "tr": "Senin Sayende",
+    "en": "Because of You"
+   },
+   "ending": 1
+  },
+  {
+   "id": "S2",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s2_tr.mp4",
+    "en": "at2_s2_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s2_tr.tr.vtt",
+     "en": "at2_s2_tr.en.vtt",
+     "de": "at2_s2_tr.de.vtt",
+     "es": "at2_s2_tr.es.vtt",
+     "fr": "at2_s2_tr.fr.vtt",
+     "pt": "at2_s2_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s2_en.tr.vtt",
+     "en": "at2_s2_en.en.vtt",
+     "de": "at2_s2_en.de.vtt",
+     "es": "at2_s2_en.es.vtt",
+     "fr": "at2_s2_en.fr.vtt",
+     "pt": "at2_s2_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 48.6,
+    "en": 48.6
+   },
+   "title": {
+    "tr": "Boş Koltuk",
+    "en": "The Empty Seat"
+   },
+   "ending": 2
+  },
+  {
+   "id": "S2B",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s2b_tr.mp4",
+    "en": "at2_s2b_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s2b_tr.tr.vtt",
+     "en": "at2_s2b_tr.en.vtt",
+     "de": "at2_s2b_tr.de.vtt",
+     "es": "at2_s2b_tr.es.vtt",
+     "fr": "at2_s2b_tr.fr.vtt",
+     "pt": "at2_s2b_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s2b_en.tr.vtt",
+     "en": "at2_s2b_en.en.vtt",
+     "de": "at2_s2b_en.de.vtt",
+     "es": "at2_s2b_en.es.vtt",
+     "fr": "at2_s2b_en.fr.vtt",
+     "pt": "at2_s2b_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 45.87,
+    "en": 45.7
+   },
+   "title": {
+    "tr": "Boş Koltuk",
+    "en": "The Empty Seat"
+   },
+   "ending": 2
+  },
+  {
+   "id": "S3",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s3_tr.mp4",
+    "en": "at2_s3_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s3_tr.tr.vtt",
+     "en": "at2_s3_tr.en.vtt",
+     "de": "at2_s3_tr.de.vtt",
+     "es": "at2_s3_tr.es.vtt",
+     "fr": "at2_s3_tr.fr.vtt",
+     "pt": "at2_s3_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s3_en.tr.vtt",
+     "en": "at2_s3_en.en.vtt",
+     "de": "at2_s3_en.de.vtt",
+     "es": "at2_s3_en.es.vtt",
+     "fr": "at2_s3_en.fr.vtt",
+     "pt": "at2_s3_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 44.2,
+    "en": 44.43
+   },
+   "title": {
+    "tr": "Geç Gelen Teşekkür",
+    "en": "A Late Thank-You"
+   },
+   "ending": 3
+  },
+  {
+   "id": "S4",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s4_tr.mp4",
+    "en": "at2_s4_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s4_tr.tr.vtt",
+     "en": "at2_s4_tr.en.vtt",
+     "de": "at2_s4_tr.de.vtt",
+     "es": "at2_s4_tr.es.vtt",
+     "fr": "at2_s4_tr.fr.vtt",
+     "pt": "at2_s4_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s4_en.tr.vtt",
+     "en": "at2_s4_en.en.vtt",
+     "de": "at2_s4_en.de.vtt",
+     "es": "at2_s4_en.es.vtt",
+     "fr": "at2_s4_en.fr.vtt",
+     "pt": "at2_s4_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 38.93,
+    "en": 37.67
+   },
+   "title": {
+    "tr": "Bedel",
+    "en": "The Price"
+   },
+   "ending": 4
+  },
+  {
+   "id": "S4G",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s4g_tr.mp4",
+    "en": "at2_s4g_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s4g_tr.tr.vtt",
+     "en": "at2_s4g_tr.en.vtt",
+     "de": "at2_s4g_tr.de.vtt",
+     "es": "at2_s4g_tr.es.vtt",
+     "fr": "at2_s4g_tr.fr.vtt",
+     "pt": "at2_s4g_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s4g_en.tr.vtt",
+     "en": "at2_s4g_en.en.vtt",
+     "de": "at2_s4g_en.de.vtt",
+     "es": "at2_s4g_en.es.vtt",
+     "fr": "at2_s4g_en.fr.vtt",
+     "pt": "at2_s4g_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 43.53,
+    "en": 42.17
+   },
+   "title": {
+    "tr": "Bedel",
+    "en": "The Price"
+   },
+   "ending": 4
+  },
+  {
+   "id": "S5",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s5_tr.mp4",
+    "en": "at2_s5_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s5_tr.tr.vtt",
+     "en": "at2_s5_tr.en.vtt",
+     "de": "at2_s5_tr.de.vtt",
+     "es": "at2_s5_tr.es.vtt",
+     "fr": "at2_s5_tr.fr.vtt",
+     "pt": "at2_s5_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s5_en.tr.vtt",
+     "en": "at2_s5_en.en.vtt",
+     "de": "at2_s5_en.de.vtt",
+     "es": "at2_s5_en.es.vtt",
+     "fr": "at2_s5_en.fr.vtt",
+     "pt": "at2_s5_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 46.5,
+    "en": 47.87
+   },
+   "title": {
+    "tr": "Geç Kalan Özür",
+    "en": "A Late Apology"
+   },
+   "ending": 5
+  },
+  {
+   "id": "S6",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s6_tr.mp4",
+    "en": "at2_s6_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s6_tr.tr.vtt",
+     "en": "at2_s6_tr.en.vtt",
+     "de": "at2_s6_tr.de.vtt",
+     "es": "at2_s6_tr.es.vtt",
+     "fr": "at2_s6_tr.fr.vtt",
+     "pt": "at2_s6_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s6_en.tr.vtt",
+     "en": "at2_s6_en.en.vtt",
+     "de": "at2_s6_en.de.vtt",
+     "es": "at2_s6_en.es.vtt",
+     "fr": "at2_s6_en.fr.vtt",
+     "pt": "at2_s6_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 46.1,
+    "en": 47.17
+   },
+   "title": {
+    "tr": "Taca Giden Top",
+    "en": "The Ball Out of Play"
+   },
+   "ending": 6
+  },
+  {
+   "id": "S7",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s7_tr.mp4",
+    "en": "at2_s7_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s7_tr.tr.vtt",
+     "en": "at2_s7_tr.en.vtt",
+     "de": "at2_s7_tr.de.vtt",
+     "es": "at2_s7_tr.es.vtt",
+     "fr": "at2_s7_tr.fr.vtt",
+     "pt": "at2_s7_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s7_en.tr.vtt",
+     "en": "at2_s7_en.en.vtt",
+     "de": "at2_s7_en.de.vtt",
+     "es": "at2_s7_en.es.vtt",
+     "fr": "at2_s7_en.fr.vtt",
+     "pt": "at2_s7_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 47.57,
+    "en": 48.27
+   },
+   "title": {
+    "tr": "Yalnız Zirve",
+    "en": "Alone at the Top"
+   },
+   "ending": 7
+  },
+  {
+   "id": "S8",
+   "kind": "end",
+   "files": {
+    "tr": "at2_s8_tr.mp4",
+    "en": "at2_s8_en.mp4"
+   },
+   "subs": {
+    "tr": {
+     "tr": "at2_s8_tr.tr.vtt",
+     "en": "at2_s8_tr.en.vtt",
+     "de": "at2_s8_tr.de.vtt",
+     "es": "at2_s8_tr.es.vtt",
+     "fr": "at2_s8_tr.fr.vtt",
+     "pt": "at2_s8_tr.pt.vtt"
+    },
+    "en": {
+     "tr": "at2_s8_en.tr.vtt",
+     "en": "at2_s8_en.en.vtt",
+     "de": "at2_s8_en.de.vtt",
+     "es": "at2_s8_en.es.vtt",
+     "fr": "at2_s8_en.fr.vtt",
+     "pt": "at2_s8_en.pt.vtt"
+    }
+   },
+   "stop_time": {
+    "tr": 47.27,
+    "en": 47.67
+   },
+   "title": {
+    "tr": "Şemsiye",
+    "en": "The Umbrella"
+   },
+   "ending": 8
+  }
+ ]
+}
